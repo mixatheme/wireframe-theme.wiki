@@ -8,10 +8,10 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 4. Move the 📁 `wireframe-theme` folder to your `wp-content/plugins` directory.
 5. Log into WordPress and activate Wireframe Theme! Have fun coding 👓 
 
-💡 Autoloading |
----
-If you use a folder name other than `wireframe-theme`, then you must require your class files individually or recompile Composer with: `$ composer dump-autoload -o`. |
+| 💡 Autoloading |
+| ------------- |
+| If you use a folder name other than `wireframe-theme`, then you must require your class files individually or recompile Composer with: `$ composer dump-autoload -o`. |
 
-💡 Multisite Users |
----
-If you are running a `Multisite` installation, you may need to `Network Enable` the `Wireframe Theme` before it appears in your site's `Plugins` screen. |
+| 💡 Multisite Users |
+| ------------- |
+| If you are running a `Multisite` installation, you may need to `Network Enable` the `Wireframe Theme` before it appears in your site's `Plugins` screen. |
