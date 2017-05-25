@@ -176,12 +176,12 @@ _What does this code do?_
 
 | 💡 **TIP** |
 | --- |
-| Since `PHP 5.3` you can use `anonymous functions`. **Wireframe is not compatible with PHP 5.2**. |
+| Since `PHP 5.3` you can use `anonymous functions`. **Wireframe Theme is not compatible with PHP 5.2**. PHP 7.x is recommended. |
 
 
 | 💡 **TIP** |
 | --- |
-| Since `PHP 5.4` you can use array brackets `[ ]` but Wireframe uses `array()` downstream to better identify arrays or for search & replace situations. |
+| Since `PHP 5.4` you can use array brackets `[ ]` but Wireframe Theme uses `array()` downstream to better identify arrays or for search & replace situations. |
 
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
