@@ -117,7 +117,7 @@ require_once WIREFRAME_THEME_DEV . 'vendor/autoload.php';
 
 | 💡 **TIP** |
 | --- |
-| How to re-compile your composer.json file for autoloading: composer dump-autoload -o |
+| How to re-compile your `composer.json` file for autoloading: `composer dump-autoload -o` |
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
