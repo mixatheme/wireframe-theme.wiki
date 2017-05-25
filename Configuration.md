@@ -64,10 +64,12 @@ Some of your template files and objects may use helper functions. You need to gr
 _Example of the Wireframe Helpers section:_
 
 ```php
-require_once WIREFRAME_HELPERS . 'custom-header.php';
-require_once WIREFRAME_HELPERS . 'template-tags.php';
-require_once WIREFRAME_HELPERS . 'extras.php';
-require_once WIREFRAME_HELPERS . 'jetpack.php';
+locate_template( WIREFRAME_THEME_API . 'functions/functions-helpers.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'functions/functions-template-tags.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'functions/functions-admin.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'functions/functions-custom-header.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'functions/functions-jetpack.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'functions/functions-extras.php', true, true );
 ```
 | 💡 **TIP** |
 | --- |
