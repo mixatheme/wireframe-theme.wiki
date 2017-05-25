@@ -13,8 +13,8 @@ Wireframe Theme is pre-configured with default data for the most common use case
 * [config-ui.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-uiphp)
 * [config-widgets.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-widgetsphp)
 
-### config-admin.php
-This config data can be passed into the Module_Admin object. The Module_Admin object handles Admin pages.
+### wireframe_theme_config_admin()
+This function returns config data for the Module_Admin object.
 
 **$wired** (bool) Description.<br>
 **$prefix** (string) Description.<br>
@@ -54,6 +54,8 @@ function wireframe_theme_config_admin() {
 	);
 }
 ```
+See: config-admin.php
+
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
 ### config-constants.php
