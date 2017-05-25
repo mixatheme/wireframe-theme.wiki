@@ -5,7 +5,7 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 1. Clone, [Download ZIP](https://github.com/mixatheme/wireframe-theme/archive/master.zip) or :octocat: [download a specific release](https://github.com/mixatheme/wireframe-theme/releases).
 2. Extract the 📦 `wireframe-theme-master.zip` or 📦 `wireframe-theme-1.x.x.zip`.
 3. Rename the extracted folder to: 📂 `wireframe-theme`.
-4. Move the 📁 `wireframe-theme` folder to your `wp-content/plugins` directory.
+4. Move the 📁 `wireframe-theme` folder to your `wp-content/themes` directory.
 5. Log into WordPress and activate Wireframe Theme! Have fun coding 👓 
 
 | 💡 Conversions |
