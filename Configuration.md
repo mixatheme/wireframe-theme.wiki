@@ -1,17 +1,17 @@
 ### Bootstrapping
 Wireframe uses the `wireframe.php` file essentially as a `bootstrapper` where most of the setup happens. The `wireframe.php` file is split up into easy-to-read and well-documented sections:
 
-* § 01. [Namespaces](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#namespaces)
-* § 02. [Access](https://github.com/mixatheme/Wireframe/wiki/Configuration#access)
-* § 03. [Constants](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#constants)
-* § 04. [Functions](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#functions)
-* § 05. [Objects](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#objects)
-* § 06. [Container](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#container)
-* § 07. [Configs](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#configs)
-* § 08. [Services](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#services)
-* § 09. [Wireframe](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe)
-* § 10. [Housekeeping](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#housekeeping)
-* § 11. [Hooks](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#hooks)
+* § 01. [Namespaces](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-01-namespaces)
+* § 02. [Access](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-02-access)
+* § 03. [Constants](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-03-constants)
+* § 04. [Functions](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-04-functions)
+* § 05. [Objects](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-05-objects)
+* § 06. [Container](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-06-container)
+* § 07. [Configs](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-07-configs)
+* § 08. [Services](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-08-services)
+* § 09. [Wireframe](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-09-wireframe)
+* § 10. [Housekeeping](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-10-housekeeping)
+* § 11. [Hooks](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-11-hooks)
 
 | 💡 **TIP** |
 | --- |
