@@ -1,5 +1,3 @@
-Wireframe Theme is pre-configured with default data for the most common use cases. Most of the heavy lifting is performed with Wireframe Theme's objects. The quickest way to get up-and-running with Wireframe Theme is to simply adjust each config file to suit your needs.
-
 ### Bootstrapping
 Wireframe uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file essentially as a `bootstrapper` where most of the setup happens. The [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file is split up into easy-to-read and well-documented sections:
 
