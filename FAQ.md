@@ -2,6 +2,8 @@ NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FOR WIREFRAME ALPHA. WE ARE CU
 
 Questions? You've come to the right place my friend. If you don't see anything here you need, mosey on over to the Issues area (don't forget to search _closed_ issues). Wireframe aims to be community-driven by talented volunteers and likeminded peeps. Play nice 👍 
 
+## Table of Contents
+
 * [Troubleshooting](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#troubleshooting)
 * [Extending](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#extending)
 * [Automation](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#automation)
