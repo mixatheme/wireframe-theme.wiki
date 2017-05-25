@@ -116,6 +116,9 @@ Wireframe "_services_" are closures you register to be added to the (object) Cor
 _Example of a Wireframe service with config data passed in:_
 
 ```php
+// 1. Registers a language service with the Core_Container.
+// 2. Instantiates the Core_Language object.
+// 3. Pass-in config data via wireframe_theme_config_language().
 $wireframe_theme_container->language = function () {
 	return new Core_Language( wireframe_theme_config_language() );
 };
