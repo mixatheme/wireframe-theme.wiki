@@ -25,7 +25,7 @@ function wireframe_theme_config_admin() {
 	$styles        = array();
 	$scripts       = array();
 	$mediamodal    = false
-	$enqueue       = $enqueue = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
+	$enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
 	$theme_page    = array();
 	$menu_pages    = array();
 	$submenu_pages = array();
