@@ -2,7 +2,7 @@ Wireframe Theme is pre-configured with default data for the most common use case
 
 ## Config Files
 
-* config-admin.php
+* (config-admin.php)[https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-adminphp]
 * config-constants.php
 * config-customizer.php
 * config-editor.php
