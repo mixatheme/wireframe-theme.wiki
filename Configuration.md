@@ -14,7 +14,20 @@ Wireframe Theme is pre-configured with default data for the most common use case
 * [config-widgets.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-widgetsphp)
 
 ### config-admin.php
-Description
+This config data can be passed into the Module_Admin object. The Module_Admin object handles Admin pages.
+
+**$wired** (bool) Description.<br>
+**$prefix** (string) Description.<br>
+**$actions** (array) Description.<br>
+**$filters** (array) Description.<br>
+**$styles** (array) Description.<br>
+**$scripts** (array) Description.<br>
+**$mediamodal** (bool) Description.<br>
+**$enqueue** (object) Description.<br>
+**$theme_page** (array) Description.<br>
+**$menu_pages** (array) Description.<br>
+**$submenu_pages** (array) Description.<br>
+**return** (array) Description.<br>
 
 ```php
 function wireframe_theme_config_admin() {
