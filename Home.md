@@ -10,7 +10,7 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 
 | 💡 Conversions |
 | ------------- |
-| After you've taken Wireframe Theme for a test drive, you may wish to re-brand parts of the theme to make it  unique for you. You can easily do this by spending a short period of time renaming prefixes, titles, functions, constants, etc. We recommend you perform a precise, case-sensitive search & replace for text such as: `Wireframe Theme`, `WIREFRAME_THEME`, `wireframe-theme`, `wireframe_theme_`, etc. |
+| After you've taken Wireframe Theme for a test drive, you may wish to re-brand parts of the theme to make it  unique for you. You can easily do this by spending a short period of time renaming prefixes, titles, functions, constants, etc. We recommend you **perform a precise, case-sensitive search & replace** for text such as: `Wireframe Theme`, `WIREFRAME_THEME`, `wireframe-theme`, `wireframe_theme_`, etc. |
 
 | 💡 Autoloading |
 | ------------- |
