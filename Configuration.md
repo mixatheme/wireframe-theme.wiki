@@ -1,0 +1,181 @@
+### Bootstrapping
+Wireframe uses the `wireframe.php` file essentially as a `bootstrapper` where most of the setup happens. The `wireframe.php` file is split up into easy-to-read and well-documented sections:
+
+* § 01. [Namespaces](https://github.com/mixatheme/Wireframe/wiki/Configuration#namespaces)
+* § 02. [Access](https://github.com/mixatheme/Wireframe/wiki/Configuration#access)
+* § 03. [Constants](https://github.com/mixatheme/Wireframe/wiki/Configuration#constants)
+* § 04. [Functions](https://github.com/mixatheme/Wireframe/wiki/Configuration#functions)
+* § 05. [Objects](https://github.com/mixatheme/Wireframe/wiki/Configuration#objects)
+* § 06. [Container](https://github.com/mixatheme/Wireframe/wiki/Configuration#container)
+* § 07. [Configs](https://github.com/mixatheme/Wireframe/wiki/Configuration#configs)
+* § 08. [Services](https://github.com/mixatheme/Wireframe/wiki/Configuration#services)
+* § 09. [Wireframe](https://github.com/mixatheme/Wireframe/wiki/Configuration#wireframe)
+* § 10. [Housekeeping](https://github.com/mixatheme/Wireframe/wiki/Configuration#housekeeping)
+* § 11. [Hooks](https://github.com/mixatheme/Wireframe/wiki/Configuration#hooks)
+
+| 💡 **TIP** |
+| --- |
+| Wireframe's `functions.php` file is gigant0r. We recommend using `code folding` in your `IDE` or `Text Editor`, then only work on the blocks you need at any given time. In case you're wondering, we use [Sublime Text 3](https://www.sublimetext.com/) with [Seti_UI](https://packagecontrol.io/packages/Seti_UI). |
+
+### § 01. Namespaces
+Declare your namespaces and any sub-namespace dependencies **in all of your class files**. In your `functions.php` file, you need to declare **all sub-namespace dependencies**. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
+
+_Example of the Wireframe Namespace:_
+
+```php
+// Namespace for Wireframe Theme base objects and modules.
+namespace MixaTheme\Wireframe\Theme;
+```
+
+| 💡 **TIP** |
+| --- |
+| If you need to `use` another namespace, don't forget to add an alias `use MixaTheme\Wireframe\Theme\<sub-namespace>\<Object>` declaration within your files. |
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 02. Access
+No direct access to this file. Although this is a small line of code, this can get complex, depending on how you wish to perform your access checks. So we decided this deserves it's own section. Also, all files should be pre-screened in one way or another for security purposes.
+
+### § 03. Constants
+After declaring your namespaces, you set the global constants you need throughout your custom WordPress theme.
+
+```php
+require_once get_template_directory() . '/wireframe_dev/wireframe/config/config-constants.php';
+```
+
+_Example of the `config-constants.php` file:_
+
+```php
+define( 'WIREFRAME_THEME_PRODUCT', 'Wireframe Theme' );
+define( 'WIREFRAME_THEME_TEXTDOMAIN', 'wireframe-theme' );
+define( 'WIREFRAME_THEME_VERSION', '1.0.0' );
+```
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 04. Functions
+Some of your template files and objects may use helper functions. You need to grab them so they're available throughout your theme.
+
+_Example of the Wireframe Helpers section:_
+
+```php
+require_once WIREFRAME_HELPERS . 'custom-header.php';
+require_once WIREFRAME_HELPERS . 'template-tags.php';
+require_once WIREFRAME_HELPERS . 'extras.php';
+require_once WIREFRAME_HELPERS . 'jetpack.php';
+```
+| 💡 **TIP** |
+| --- |
+| You can use `require()` or `require_once()` on final parent files. If you wish to allow child theme overloading, you can use the [`locate_template()`](https://codex.wordpress.org/Function_Reference/locate_template) function. |
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 05. Objects
+Text
+
+_Example:_
+
+```php
+Code
+```
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 06. Container
+Text
+
+_Example:_
+
+```php
+Code
+```
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 07. Configs
+Text
+
+_Example:_
+
+```php
+Code
+```
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 08. Services
+Wireframe "_services_" are closures you register to be added to the (object) Core_Container `$_storage` array. The `Core_Container` holds all your services so you can have access to them later. Your `Core_Theme` object uses these `services` to instantiate your dependency objects, with config data passed in (as a parameter).
+
+_Example of a Wireframe service with config data passed in:_
+
+```php
+$wireframe_theme_container->language = function () {
+		return new Core_Language( wireframe_theme_config_language() );
+	};
+```
+
+| 💡 **TIP** |
+| --- |
+| Since `PHP 5.3` you can use `anonymous functions`. **Wireframe is not compatible with PHP 5.2**. |
+
+
+| 💡 **TIP** |
+| --- |
+| Since `PHP 5.4` you can use array brackets `[ ]` but Wireframe uses `array()` downstream to better identify arrays or for search & replace situations. |
+
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 09. Wireframe
+You can now "wire" all your dependencies together (hence, the name, _Wireframe_) by instantiating your dependencies into the `Core_Theme()` object. Voila! Happy Dance?
+
+_Example of multiple Wireframe services passed into the `Core_Theme` object:_
+
+```php
+$wireframe_theme = new Core_Theme(
+	$wireframe_theme_container->language,
+	$wireframe_theme_container->notices,
+	$wireframe_theme_container->ui,
+	$wireframe_theme_container->navigation,
+	$wireframe_theme_container->widgets,
+	$wireframe_theme_container->features,
+	$wireframe_theme_container->customizer,
+	$wireframe_theme_container->editor,
+	$wireframe_theme_container->admin
+);
+```
+
+| 💡 **TIP** |
+| --- |
+| You might habitually add a comma at the end of array arguments, but do not add a trailing comma on the last parameter of an object. |
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 10. Housekeeping
+Text
+
+_Example:_
+
+```php
+Code
+```
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+### § 11. Hooks
+After your objects are initialized, you can target any **public** object method you need using `hooks`. You generally do not need to run hooks via the `__construct()` magic method, since you can fire `hooks` via `functions.php` like so...
+
+_Example of the Wireframe Hooks section with array callable syntax:_
+
+```php
+add_action( 'after_switch_theme', array( $wireframe_theme_container->notices, 'warn_activated' ), 10, 0 );
+```
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki#bootstrapping)
+
+
+
+
+| 💡 **TIP** |
+| --- |
+| After you get the hang of Wireframe, you'll probably want to condense things. You may wish to split the `functions.php` file into multiple includes for maintainability. Our main objective was to bootstrap ALL config variables in 1 single file for your development pleasure. |
