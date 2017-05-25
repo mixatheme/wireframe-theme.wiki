@@ -11,7 +11,7 @@ Wireframe Theme is pre-configured with default data for the most common use case
 * [config-navigation.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-navigationphp)
 * [config-notices.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-noticesphp)
 * [config-ui.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-uiphp)
-* config-widgets.php
+* [config-widgets.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-widgetsphp)
 
 ### config-admin.php
 Description
