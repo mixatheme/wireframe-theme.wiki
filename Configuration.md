@@ -126,7 +126,7 @@ require_once WIREFRAME_THEME_DEV . 'vendor/autoload.php';
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 06. Container
-Wireframe Theme needs to wire objects to the Core_Container `$_storage` array. You must first declare a variable for your container. Then, you can add services later using that container object.
+Wireframe Theme needs to wire objects to the Core_Container `$_storage` array. You must first declare a variable for your Core_Container object. Then, you can add services later using closure syntax.
 
 _Example declaration for your services container:_
 
