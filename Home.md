@@ -18,4 +18,4 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 
 | 💡 Multisite Users |
 | ------------- |
-| If you are running a `Multisite` installation, you may need to `Network Enable` the `Wireframe Theme` before it appears in your site's `Plugins` screen. |
+| If you are running a `Multisite` installation, you may need to `Network Enable` the `Wireframe Theme` before it appears in your site's `Appearance/Themes` screen. |
