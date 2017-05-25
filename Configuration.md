@@ -20,7 +20,7 @@ Wireframe uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/
 | Wireframe's [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file can get large. We recommend using `code folding` in your `IDE` or `Text Editor`, then only work on the blocks you need at any given time. In case you're wondering, we use [Sublime Text 3](https://www.sublimetext.com/) with [Seti_UI](https://packagecontrol.io/packages/Seti_UI). |
 
 ### § 01. Namespaces
-Declare your namespaces and any sub-namespace dependencies **in all of your class files**. In your [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file, you should also declare any **sub-namespace dependencies** you need. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
+Declare your PHP namespaces and any sub-namespace dependencies **in all of your class files**. In your [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file, you should also declare any **sub-namespace dependencies** you need. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
 
 _Example of the Wireframe Theme namespace:_
 
@@ -158,7 +158,7 @@ locate_template( WIREFRAME_THEME_API . 'config/config-admin.php', true, true );
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 08. Services
-Wireframe "_services_" are closures you register to be added to the (object) Core_Container `$_storage` array. The `Core_Container` holds all your services so you can have access to them later. Your `Core_Theme` object uses these `services` to instantiate your dependency objects, with config data passed in (as a parameter).
+Wireframe Theme "_services_" are closures you register to be added to the (object) Core_Container `$_storage` array. The `Core_Container` holds all your services so you can have access to them later. Your `Core_Theme` object uses these `services` to instantiate your dependency objects, with config data passed in (as a parameter).
 
 _Example of a Wireframe service with config data passed in:_
 
@@ -172,7 +172,7 @@ _What does this code do?_
 
 1. Registers a language service with the Core_Container.
 2. Instantiates the Core_Language object.
-3. Pass-in config data from wireframe_theme_config_language().
+3. Pass-in config data from wireframe_theme_config_language() function.
 
 | 💡 **TIP** |
 | --- |
@@ -208,7 +208,7 @@ $wireframe_theme = new Core_Theme(
 _What does this code do?_
 
 1. Instantiates the Core_Theme object.
-2. Pass-in service objects as dependencies.
+2. Pass-in services objects as dependencies.
 
 | 💡 **TIP** |
 | --- |
@@ -243,3 +243,5 @@ add_action( 'after_switch_theme', array( $wireframe_theme_container->notices, 'w
 | After you get the hang of Wireframe, you'll probably want to condense things. Your custom theme may or may not need all the docblock comments we provided. You may also wish to put all of your includes into a single file, etc. We feel Wireframe Theme can be more condensed to save on file size and file count, but we wanted to start you off with a structure we feel helps you the most! |
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
+
+_This Wiki will continue to be updated. Keep checking back!_
