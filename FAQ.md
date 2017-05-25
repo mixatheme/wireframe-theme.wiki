@@ -2,8 +2,6 @@ NOTE: THIS WIKI PAGE WAS WRITTEN WAY BACK IN 2015 FOR WIREFRAME ALPHA. WE ARE CU
 
 Questions? You've come to the right place my friend. If you don't see anything here you need, mosey on over to the Issues area (don't forget to search _closed_ issues). Wireframe aims to be community-driven by talented volunteers and likeminded peeps. Play nice 👍 
 
-## Table of Contents
-
 * [Troubleshooting](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#troubleshooting)
 * [Extending](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#extending)
 * [Automation](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#automation)
@@ -23,7 +21,7 @@ We created Wireframe Theme to suit _our own internal workflow_, hoping that othe
 #### Where are all the neat features?
 Wireframe Theme is not a theme with bloated features. Developers use Wireframe Theme as a starting point, roll their own features, then release their themes to the public. Consumers install Wireframe Theme because they enjoy simplicity, are versed in front-end design or wish to learn a little bit of Object Oriented Programming.
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
 ## Extending
 
@@ -41,7 +39,7 @@ Remember: Wireframe Theme was built with an OOP approach in mind. Wireframe Them
 #### Can I remove code comments from Wireframe Theme files?
 Yes. If you're using Wireframe Theme as a starter theme, you may wish to trim/remove any extraneous code or comments you don't need from Wireframe prior to packaging or distributing your theme to a marketplace. Just about every line of code in Wireframe Theme is commented for completeness and educational purposes. **Note:** If you use [_phpDocumentor_](https://www.phpdoc.org/) (optional) with your theme, you may wish to keep much of the comments intact.
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
 ## Automation
 
@@ -57,7 +55,7 @@ Not out-of-the-box. We've opted to not enforce Composer dependencies because som
 #### Does Wireframe Theme use Task Runners?
 No. We don't enforce _package managers_ or _task runners_ because you shouldn't feel "_over-stacked_" or "_locked-down_" to what _we_ use. Wireframe Theme is a WordPress theme—not a large scale project for Enterprise. The amount of time/work involved setting up an environment, learning a new syntax/language, maintaining certain tasks, training, all outweigh the fact that Wireframe is just a theme. Any Developer already familiar and using an Automation workflow will probably have it set up by the time you read this paragraph.
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
 ## Coding Standards
 
@@ -70,7 +68,7 @@ Yes. We've adopted a hybrid [PSR-4](http://www.php-fig.org/psr/psr-4/) for autol
 #### Is Wireframe Theme compatible with PHPCS?
 Yes. However, since we use PSR and other OOP patterns in our **class files**, [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) + [WPCS](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards) may throw some unexpected errors or false positives for Wireframe **classes**. For example, we use DI for object dependencies. [WPCS](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards) will throw an error for, "_Unknown type hint._" Also, some file structures are capitalized. This may throw [WPCS](https://github.com/WordPress-Coding-Standards/WordPress-Coding-Standards) errors, just FYI.
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
 ## Object-Oriented Programming
 
@@ -80,7 +78,7 @@ Yes. Since you're using Wireframe Theme, you probably wish to learn OOP or alrea
 #### How can I learn OOP?
 Read, read, and more reading! But if you don't like reading, you should checkout the [Derek Banas YouTube channel](https://www.youtube.com/user/derekbanas). OOP is not for everyone. Some people enjoy using OOP. Some people prefer procedual programming. We hope you can at least have an educational takeaway from using OOP alongside WordPress Theme Development.
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
 ## Licensing
 
@@ -93,7 +91,7 @@ Yes! This is exactly what Wireframe Theme was created for: derivative works. It'
 #### Can I just buy a Pro version of Wireframe Theme?
 No. We developed Wireframe Theme for 1 purpose only: challenge ourselves to build an object-oriented WordPress theme, then release it to the public under the GPL for educational purposes. We sell commercial products, but Wireframe Theme is totes free without any kind of "_Pro_" version or "_Freemium_" model. Ain't nobody got time for 🐮  💩 
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
 ## About Us
 
@@ -106,4 +104,4 @@ Tada Burke is a Creative Director (who codes) based in Washington, DC USA.
 #### How do I pronounce Tada?
 Tada Burke has a Thai first name and an Irish last name. He's Thairish! The proper way to pronounce his name is: Tah-da (rhymes with Prada or Dada-ism). Stop laughing :tada: But it's okay if you say it wrong **the first time** (loud echo).
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
