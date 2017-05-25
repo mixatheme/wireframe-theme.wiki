@@ -18,12 +18,11 @@ Wireframe uses the `wireframe.php` file essentially as a `bootstrapper` where mo
 | Wireframe's `functions.php` file is gigant0r. We recommend using `code folding` in your `IDE` or `Text Editor`, then only work on the blocks you need at any given time. In case you're wondering, we use [Sublime Text 3](https://www.sublimetext.com/) with [Seti_UI](https://packagecontrol.io/packages/Seti_UI). |
 
 ### § 01. Namespaces
-Declare your namespaces and any sub-namespace dependencies **in all of your class files**. In your `functions.php` file, you need to declare **all sub-namespace dependencies**. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
+Declare your namespaces and any sub-namespace dependencies **in all of your class files**. In your `wireframe.php` file, you should also declare any **sub-namespace dependencies** you need. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
 
-_Example of the Wireframe Namespace:_
+_Example of the Wireframe Theme namespace:_
 
 ```php
-// Namespace for Wireframe Theme base objects and modules.
 namespace MixaTheme\Wireframe\Theme;
 ```
 
