@@ -1,7 +1,7 @@
 Wireframe Theme is pre-configured with default data for the most common use cases. Most of the heavy lifting is performed with Wireframe Theme's objects. The quickest way to get up-and-running with Wireframe Theme is to simply adjust each config file to suit your needs.
 
 ### Bootstrapping
-Wireframe uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file essentially as a `bootstrapper` where most of the setup happens. The `wireframe.php` file is split up into easy-to-read and well-documented sections:
+Wireframe uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file essentially as a `bootstrapper` where most of the setup happens. The [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file is split up into easy-to-read and well-documented sections:
 
 * § 01. [Namespaces](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-01-namespaces)
 * § 02. [Access](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-02-access)
@@ -17,10 +17,10 @@ Wireframe uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/
 
 | 💡 **TIP** |
 | --- |
-| Wireframe's `functions.php` file is gigant0r. We recommend using `code folding` in your `IDE` or `Text Editor`, then only work on the blocks you need at any given time. In case you're wondering, we use [Sublime Text 3](https://www.sublimetext.com/) with [Seti_UI](https://packagecontrol.io/packages/Seti_UI). |
+| Wireframe's [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file can get large. We recommend using `code folding` in your `IDE` or `Text Editor`, then only work on the blocks you need at any given time. In case you're wondering, we use [Sublime Text 3](https://www.sublimetext.com/) with [Seti_UI](https://packagecontrol.io/packages/Seti_UI). |
 
 ### § 01. Namespaces
-Declare your namespaces and any sub-namespace dependencies **in all of your class files**. In your `wireframe.php` file, you should also declare any **sub-namespace dependencies** you need. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
+Declare your namespaces and any sub-namespace dependencies **in all of your class files**. In your [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file, you should also declare any **sub-namespace dependencies** you need. If you create or extend a class, don't forget to add your namespace dependencies and maybe **recompile your autoloader** for changes to take effect.
 
 _Example of the Wireframe Theme namespace:_
 
@@ -48,7 +48,7 @@ defined( 'ABSPATH' ) or die();
 ```
 
 ### § 03. Constants
-In order to re-use URL's, paths, strings, etc. throughout your files, you need to set constants. The constants for Wireframe Theme are declared in your `config-constants.php` config file, so you need to grab it.
+In order to re-use URL's, paths, strings, etc. throughout your files, you need to set constants. The constants for Wireframe Theme are declared in your [config-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-constants.php) config file, so you need to grab it.
 
 ```php
 require_once get_template_directory() . '/wireframe_dev/wireframe/config/config-constants.php';
@@ -84,7 +84,7 @@ locate_template( WIREFRAME_THEME_API . 'functions/functions-extras.php', true, t
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 05. Objects
-You now need to load any class files for your theme. Use `require_once()` to load your dependencies 1-by-1. This is the default option because some Developers don't use Composer. You can also load classes via Composer's `composer.json` file. If you prefer autoloading and add new class files, you must re-compile `composer.json`. Autoloading is the preferred option for loading your objects.
+You now need to load any class files for your theme. Use `require_once()` to load your dependencies 1-by-1. This is the default option because some Developers don't use Composer. You can also load classes via Composer's [composer.json](https://github.com/mixatheme/wireframe-theme/blob/master/composer.json) file. If you prefer autoloading and add new class files, you must re-compile [composer.json](https://github.com/mixatheme/wireframe-theme/blob/master/composer.json)`. Autoloading is the preferred option for loading your objects.
 
 _Example loading class files manually:_
 
@@ -123,7 +123,7 @@ require_once WIREFRAME_THEME_DEV . 'vendor/autoload.php';
 
 | 💡 **TIP** |
 | --- |
-| How to re-compile your `composer.json` file for autoloading: `composer dump-autoload -o` |
+| How to re-compile your [composer.json](https://github.com/mixatheme/wireframe-theme/blob/master/composer.json) file for autoloading: `composer dump-autoload -o` |
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
