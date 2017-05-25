@@ -3,14 +3,14 @@ Wireframe Theme is pre-configured with default data for the most common use case
 ## Config Files
 
 * [config-admin.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-adminphp)
-* config-constants.php
-* config-customizer.php
-* config-editor.php
-* config-features.php
-* config-language.php
-* config-navigation.php
-* config-notices.php
-* config-ui.php
+* [config-constants.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-constantsphp)
+* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-customizerphp)
+* [config-editor.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-editorphp)
+* [config-features.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-featuresphp)
+* [config-language.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-languagephp)
+* [config-navigation.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-navigationphp)
+* [config-notices.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-noticesphp)
+* [config-ui.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-uiphp)
 * config-widgets.php
 
 ### config-admin.php
