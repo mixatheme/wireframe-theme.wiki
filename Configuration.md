@@ -78,13 +78,46 @@ locate_template( WIREFRAME_THEME_API . 'functions/functions-extras.php', true, t
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 05. Objects
-Text
+You now need to load any class files for your theme. Use `require_once()` to load your dependencies 1-by-1. This is the default option because some Developers don't use Composer. You can also load classes via Composer's `composer.json` file. If you prefer autoloading and add new class files, you must re-compile `composer.json`. Autoloading is the preferred option for loading your objects.
 
-_Example:_
+_Example loading class files manually:_
 
 ```php
-Code
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-module-abstract.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-container-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-container.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-enqueue-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-enqueue.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-language-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-language.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-theme-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'core/core-theme.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/admin/module-admin-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/admin/module-admin.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/customizer/module-customizer-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/customizer/module-customizer.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/editor/module-editor-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/editor/module-editor.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/features/module-features-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/features/module-features.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/navigation/module-navigation-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/navigation/module-navigation.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/notices/module-notices-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/notices/module-notices.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/ui/module-ui-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/ui/module-ui.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/widgets/module-widgets-interface.php';
+require_once WIREFRAME_THEME_OBJECTS . 'module/widgets/module-widgets.php';
 ```
+_Example loading class files with Autoloading:_
+
+```php
+require_once WIREFRAME_THEME_DEV . 'vendor/autoload.php';
+```
+
+| 💡 **TIP** |
+| --- |
+| How to re-compile your composer.json file for autoloading: composer dump-autoload -o |
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
