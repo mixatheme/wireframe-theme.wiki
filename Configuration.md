@@ -122,23 +122,31 @@ require_once WIREFRAME_THEME_DEV . 'vendor/autoload.php';
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 06. Container
-Text
+Wireframe Theme needs to wire objects to the Core_Container `$_storage` array. You must first declare a variable for your container. Then, you can add services later using that container object.
 
-_Example:_
+_Example declaration for your services container:_
 
 ```php
-Code
+$wireframe_theme_container = new Core_Container();
 ```
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 07. Configs
-Text
+Your services objects need data, so you should grab them. You store your data in callable functions which return arrays of data. These functions are individual config files you then pass into your service objects as a parameter.
 
 _Example:_
 
 ```php
-Code
+locate_template( WIREFRAME_THEME_API . 'config/config-language.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-notices.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-ui.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-navigation.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-widgets.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-features.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-customizer.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-editor.php', true, true );
+locate_template( WIREFRAME_THEME_API . 'config/config-admin.php', true, true );
 ```
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
