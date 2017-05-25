@@ -42,7 +42,7 @@ defined( 'ABSPATH' ) or die();
 ```
 
 ### § 03. Constants
-In order to re-use URL's, paths, strings, etc. throughout your files, you need to set constants for your custom WordPress theme. The constants for Wireframe Theme are declared in your `config-constants.php` config file.
+In order to re-use URL's, paths, strings, etc. throughout your files, you need to set constants. The constants for Wireframe Theme are declared in your `config-constants.php` config file, so you need to grab it.
 
 ```php
 require_once get_template_directory() . '/wireframe_dev/wireframe/config/config-constants.php';
