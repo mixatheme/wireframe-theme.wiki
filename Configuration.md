@@ -2,7 +2,7 @@ Wireframe Theme is pre-configured with default data for the most common use case
 
 ## Config Files
 
-* [config-admin.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-adminphp)
+* [config-admin.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_admin)
 * [config-constants.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-constantsphp)
 * [config-customizer.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-customizerphp)
 * [config-editor.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-editorphp)
@@ -12,6 +12,18 @@ Wireframe Theme is pre-configured with default data for the most common use case
 * [config-notices.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-noticesphp)
 * [config-ui.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-uiphp)
 * [config-widgets.php](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-widgetsphp)
+
+## Function Reference
+
+* [wireframe_theme_config_admin()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_admin)
+* [wireframe_theme_config_customizer()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_customizer)
+* * [wireframe_theme_config_editor()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_editor)
+* * [wireframe_theme_config_features()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_features)
+* * [wireframe_theme_config_language()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_language)
+* * [wireframe_theme_config_navigation()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_navigation)
+* * [wireframe_theme_config_notices()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_notices)
+* * [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
+* * [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
 
 ### wireframe_theme_config_admin()
 This function returns config data for the Module_Admin object.
