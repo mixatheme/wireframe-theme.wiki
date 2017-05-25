@@ -158,6 +158,11 @@ $wireframe_theme = new Core_Theme(
 );
 ```
 
+_What does this code do?_
+
+1. Instantiates the Core_Theme object.
+2. Pass-in service objects as dependencies.
+
 | 💡 **TIP** |
 | --- |
 | You might habitually add a comma at the end of array arguments, but do not add a trailing comma on the last parameter of an object. |
