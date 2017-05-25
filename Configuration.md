@@ -181,7 +181,7 @@ add_action( 'admin_notices', array( $wireframe_theme_container->notices, 'error_
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 11. Hooks
-After your objects are initialized, you can target any **public** object method you need using `hooks`. You generally do not need to run hooks via the `__construct()` magic method, since you can fire `hooks` via `functions.php` like so...
+After your objects are initialized, you can target any **public** object method you need using `hooks`. You generally do not need to run hooks via the `__construct()` magic method in your objects, since you can always manually fire `hooks` like so...
 
 _Example of the Wireframe Hooks section with array callable syntax:_
 
