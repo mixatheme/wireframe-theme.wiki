@@ -170,12 +170,12 @@ _What does this code do?_
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
 
 ### § 10. Housekeeping
-Text
+Check if Wireframe Theme is properly initialized. You can perform any clean-up tasks here, or simply output a warning if `$wireframe_theme` fails. Your template files now have access to objects beyond this point.
 
-_Example:_
+_Example error notice hook if initialization fails:_
 
 ```php
-Code
+add_action( 'admin_notices', array( $wireframe_theme_container->notices, 'error_init' ), 10, 0 );
 ```
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
