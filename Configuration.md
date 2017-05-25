@@ -1,1 +1,1 @@
-TODO
+Wireframe Theme is pre-configured with default data for the most common use cases. Most of the heavy lifting is performed with Wireframe Theme's objects. The quickest way to get up-and-running with Wireframe Theme is to simply adjust each config file to suit your needs.
