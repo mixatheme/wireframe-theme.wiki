@@ -17,7 +17,29 @@ Wireframe Theme is pre-configured with default data for the most common use case
 Description
 
 ```php
-Code
+function wireframe_theme_config_admin() {
+	$wired         = true
+	$prefix        = 'wireframe_theme';
+	$actions       = array();
+	$filters       = array();
+	$styles        = array();
+	$scripts       = array();
+	$mediamodal    = false
+	$enqueue       = $enqueue = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
+	$theme_page    = array();
+	$menu_pages    = array();
+	$submenu_pages = array();
+	return array(
+		'wired'         => $wired,
+		'prefix'        => $prefix,
+		'actions'       => $actions,
+		'filters'       => $filters,
+		'enqueue'       => $enqueue,
+		'theme_page'    => $theme_page,
+		'menu_pages'    => $menu_pages,
+		'submenu_pages' => $submenu_pages,
+	);
+}
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
