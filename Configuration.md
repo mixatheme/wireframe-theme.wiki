@@ -35,8 +35,14 @@ namespace MixaTheme\Wireframe\Theme;
 ### § 02. Access
 No direct access to this file. Although this is a small line of code, this can get complex, depending on how you wish to perform your access checks. So we decided this deserves it's own section. Also, all files should be pre-screened in one way or another for security purposes.
 
+_Example to deny loading a file directly:_
+
+```php
+defined( 'ABSPATH' ) or die();
+```
+
 ### § 03. Constants
-After declaring your namespaces, you set the global constants you need throughout your custom WordPress theme.
+After declaring your namespaces, you set the global constants you need for your custom WordPress theme. The constants for Wireframe Theme are declared in your `config-constants.php` config file.
 
 ```php
 require_once get_template_directory() . '/wireframe_dev/wireframe/config/config-constants.php';
