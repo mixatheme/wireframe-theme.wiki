@@ -28,7 +28,7 @@ namespace MixaTheme\Wireframe\Theme;
 
 | 💡 **TIP** |
 | --- |
-| PHP Namespaces requires PHP version 5.3.0 or above. |
+| PHP Namespaces requires PHP version 5.3.0 or above. **Wireframe Theme is only compatible with PHP 5.6 or above.** PHP 7.x is recommended. |
 
 | 💡 **TIP** |
 | --- |
