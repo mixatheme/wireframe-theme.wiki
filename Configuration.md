@@ -240,6 +240,6 @@ add_action( 'after_switch_theme', array( $wireframe_theme_container->notices, 'w
 
 | 💡 **TIP** |
 | --- |
-| After you get the hang of Wireframe, you'll probably want to condense things. You may wish to split the `functions.php` file into multiple includes for maintainability. Our main objective was to bootstrap ALL config variables in 1 single file for your development pleasure. |
+| After you get the hang of Wireframe, you'll probably want to condense things. Your custom theme may or may not need all the docblock comments we provided. You may also wish to put all of your includes into a single file, etc. We feel Wireframe Theme can be more condensed to save on file size and file count, but we wanted to start you off with a structure we feel helps you the most! |
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
