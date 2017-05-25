@@ -28,6 +28,10 @@ namespace MixaTheme\Wireframe\Theme;
 
 | 💡 **TIP** |
 | --- |
+| PHP Namespaces requires PHP version 5.3.0 or above. |
+
+| 💡 **TIP** |
+| --- |
 | If you need to `use` another namespace, don't forget to add an alias `use MixaTheme\Wireframe\Theme\<sub-namespace>\<Object>` declaration within your files. |
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#bootstrapping)
