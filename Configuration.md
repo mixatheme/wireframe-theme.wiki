@@ -1,6 +1,7 @@
 Wireframe Theme is pre-configured with default data for the most common use cases. Most of the heavy lifting is performed with Wireframe Theme's objects. The quickest way to get up-and-running with Wireframe Theme is to simply adjust each config file to suit your needs.
 
 ## Config Files
+Each config file is comprised of a single function which returns an array of arguments you define. The config function then can be used to pass this data into an object of your choice as a $config parameter. Below is a list of the current config files packaged with Wireframe Theme.
 
 * [config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
 * [config-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-constants.php)
