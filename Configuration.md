@@ -30,30 +30,30 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 
 **Parameters**
 
-| Parameter | Type | Description |
-| ------------- | ------------- | ------------- |
-| None | None | This function does not have parameters. |
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
 
 **Arguments**
 
-| Variable | Type | Description |
-| ------------- | ------------- | ------------- |
-| **$wired** | (bool) | Description. |
-| **$prefix** | (string) | Description. |
-| **$actions** | (array) | Description. |
-| **$filters** | (array) | Description. |
-| **$styles** | (array) | Description. |
-| **$scripts** | (array) | Description. |
-| **$mediamodal** | (bool) | Description. |
-| **$enqueue** | (object) | Description. |
-| **$theme_page** | (array) | Description. |
-| **$menu_pages** | (array) | Description. |
-| **$submenu_pages** | (array) | Description. |
+| Variable           | Type     | Description  |
+| ------------------ | -------- | ------------ |
+| **$wired**         | (bool)   | Description. |
+| **$prefix**        | (string) | Description. |
+| **$actions**       | (array)  | Description. |
+| **$filters**       | (array)  | Description. |
+| **$styles**        | (array)  | Description. |
+| **$scripts**       | (array)  | Description. |
+| **$mediamodal**    | (bool)   | Description. |
+| **$enqueue**       | (object) | Description. |
+| **$theme_page**    | (array)  | Description. |
+| **$menu_pages**    | (array)  | Description. |
+| **$submenu_pages** | (array)  | Description. |
 
 **Return**
 
-| Return | Type | Description |
-| ------------- | ------------- | ------------- |
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
 | **return** | (array) | Description. |
 
 **Examples**
@@ -86,70 +86,69 @@ function wireframe_theme_config_admin() {
 
 **Source**
 
-config-admin.php
+[config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
+---
 
 ### wireframe_theme_config_customizer()
-Description
+This function returns config data for the [Module_Customizer](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/customizer/module-customizer.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+| **$styles**  | (array)  | Description. |
+| **$scripts** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
 
 ```php
-Code
+function wireframe_theme_config_customizer() {
+    $wired         = true
+    $prefix        = 'wireframe_theme';
+    $actions       = array();
+    $filters       = array();
+    $styles        = array();
+    $scripts       = array();
+    $mediamodal    = false
+    $enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
+    $theme_page    = array();
+    $menu_pages    = array();
+    $submenu_pages = array();
+    return array(
+        'wired'         => $wired,
+        'prefix'        => $prefix,
+        'actions'       => $actions,
+        'filters'       => $filters,
+        'enqueue'       => $enqueue,
+        'theme_page'    => $theme_page,
+        'menu_pages'    => $menu_pages,
+        'submenu_pages' => $submenu_pages,
+    );
+}
 ```
+
+**Source**
+
+[config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
+
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
-### wireframe_theme_config_editor()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
-
-### wireframe_theme_config_features()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
-
-### wireframe_theme_config_language()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
-
-### wireframe_theme_config_navigation()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
-
-### wireframe_theme_config_notices()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
-
-### wireframe_theme_config_ui()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
-
-### wireframe_theme_config_widgets()
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
