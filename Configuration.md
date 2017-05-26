@@ -27,6 +27,15 @@ Config functions pass data as a callable parameter into an object of your choice
 * [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
 * [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
 
+**Example**
+_Example of a config function being passed into an object parameter:_
+
+```php
+$wireframe_theme_container->features = function () {
+	return new Module_Features( wireframe_theme_config_features() );
+};
+```
+
 ### wireframe_theme_config_admin()
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
 
