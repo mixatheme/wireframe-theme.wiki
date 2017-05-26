@@ -39,7 +39,7 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 | Variable           | Type     | Description  |
 | ------------------ | -------- | ------------ |
 | **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc.. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
 | **$actions**       | (array)  | Actions to be hoooked. |
 | **$filters**       | (array)  | Filters to be hooked. |
 | **$styles**        | (array)  | Styles to be hooked. |
@@ -88,12 +88,12 @@ This function returns config data for the [Module_Customizer](https://github.com
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
-| **$styles**  | (array)  | Description. |
-| **$scripts** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
+| **$styles**        | (array)  | Styles to be hooked. |
+| **$scripts**       | (array)  | Scripts to be hooked. |
 | **$settings** | (array)  | Description. |
 | **$partials** | (array)  | Description. |
 | **$controls** | (array)  | Description. |
@@ -140,10 +140,10 @@ This function returns config data for the [Module_Editor](https://github.com/mix
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$editor_style** | (array)  | Description. |
 | **$style_formats** | (array)  | Description. |
 
@@ -185,10 +185,10 @@ This function returns config data for the [Module_Features](https://github.com/m
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$custom_header** | (array)  | Description. |
 | **$content_width** | (array)  | Description. |
 | **$post_thumbnails** | (array)  | Description. |
@@ -241,10 +241,10 @@ This function returns config data for the [Core_Language](https://github.com/mix
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$module** | (string)  | Is this module for a theme or a plugin? |
 | **$deprecated** | (bool)  | Description. |
 | **$path** | (string)  | Description. |
@@ -287,10 +287,10 @@ This function returns config data for the [Module_Navigation](https://github.com
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$primary_menu** | (array)  | Description. |
 | **$secondary_menu** | (array)  | Description. |
 | **$tertiary_menu** | (array)  | Description. |
@@ -333,10 +333,10 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$notices** | (array)  | Description. |
 
 **Return**
@@ -377,10 +377,10 @@ This function returns config data for the [Module_UI](https://github.com/mixathe
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$enqueue** | (array)  | Description. |
 
 **Return**
@@ -421,10 +421,10 @@ This function returns config data for the [Module_Widgets](https://github.com/mi
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Description. |
-| **$prefix**  | (string) | Description. |
-| **$actions** | (array)  | Description. |
-| **$filters** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
 | **$registered** | (array)  | Description. |
 | **$unregistered** | (array)  | Description. |
 
