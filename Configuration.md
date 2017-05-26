@@ -514,7 +514,28 @@ This function returns config data for the [Module_Navigation](https://github.com
 **Examples**
 
 ```php
-Code
+$args = array(
+	'primary_menu'   => array(
+		'menu'            => '',
+		'menu_class'      => 'menu nav-menu',
+		'menu_id'         => 'primary-menu',
+		'container'       => 'div',
+		'container_class' => 'menu-all-pages-container',
+		'container_id'    => '',
+		'fallback_cb'     => '',
+		'before'          => '',
+		'after'           => '',
+		'link_before'     => '',
+		'link_after'      => '',
+		'echo'            => true,
+		'depth'           => 0,
+		'walker'          => $walker,
+		'theme_location'  => 'primary',
+		'items_wrap'      => '<div><ul id="%1$s" class="%2$s">%3$s</ul></div>',
+	),
+	'secondary_menu' => array(),
+	'tertiary_menu'  => array(),
+);
 ```
 
 **See**
