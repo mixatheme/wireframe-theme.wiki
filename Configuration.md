@@ -106,7 +106,7 @@ This function returns config data for the [Module_Customizer](https://github.com
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Customizer object. |
 
 **Examples**
 
@@ -151,7 +151,7 @@ This function returns config data for the [Module_Editor](https://github.com/mix
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Editor object. |
 
 **Examples**
 
@@ -207,7 +207,7 @@ This function returns config data for the [Module_Features](https://github.com/m
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Features object. |
 
 **Examples**
 
@@ -253,7 +253,7 @@ This function returns config data for the [Core_Language](https://github.com/mix
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Core_Language object. |
 
 **Examples**
 
@@ -285,21 +285,21 @@ This function returns config data for the [Module_Navigation](https://github.com
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**          | (bool)   | Wires actions & filters at runtime. |
+| Variable            | Type     | Description                                        |
+| ------------------- | -------- | -------------------------------------------------- |
+| **$wired**          | (bool)   | Wires actions & filters at runtime.                |
 | **$prefix**         | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**        | (array)  | Actions to be hoooked. |
-| **$filters**        | (array)  | Filters to be hooked. |
-| **$primary_menu**   | (array)  | Registers the primary menu for your theme. |
-| **$secondary_menu** | (array)  | Registers the secondary menu for your theme. |
-| **$tertiary_menu**  | (array)  | Registers the tertiary menu for your theme. |
+| **$actions**        | (array)  | Actions to be hoooked.                             |
+| **$filters**        | (array)  | Filters to be hooked.                              |
+| **$primary_menu**   | (array)  | Registers the primary menu for your theme.         |
+| **$secondary_menu** | (array)  | Registers the secondary menu for your theme.       |
+| **$tertiary_menu**  | (array)  | Registers the tertiary menu for your theme.        |
 
 **Return**
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Navigation object. |
 
 **Examples**
 
@@ -331,19 +331,19 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**   | (bool)   | Wires actions & filters at runtime. |
+| Variable     | Type     | Description                                        |
+| ------------ | -------- | -------------------------------------------------- |
+| **$wired**   | (bool)   | Wires actions & filters at runtime.                |
 | **$prefix**  | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions** | (array)  | Actions to be hoooked. |
-| **$filters** | (array)  | Filters to be hooked. |
-| **$notices** | (array)  | Registers notices to be hooked. |
+| **$actions** | (array)  | Actions to be hoooked.                             |
+| **$filters** | (array)  | Filters to be hooked.                              |
+| **$notices** | (array)  | Registers notices to be hooked.                    |
 
 **Return**
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Notices object. |
 
 **Examples**
 
@@ -375,19 +375,19 @@ This function returns config data for the [Module_UI](https://github.com/mixathe
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$enqueue** | (array)  | Description. |
+| Variable     | Type     | Description                                                            |
+| ------------ | -------- | ---------------------------------------------------------------------- |
+| **$wired**   | (bool)   | Wires actions & filters at runtime.                                    |
+| **$prefix**  | (string) | Prefix for various strings, handles, scripts, etc.                     |
+| **$actions** | (array)  | Actions to be hoooked.                                                 |
+| **$filters** | (array)  | Filters to be hooked.                                                  |
+| **$enqueue** | (object) | Instantiate Core_Enqueue with $prefix, $styles, $scripts, $mediamodal. |
 
 **Return**
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_UI object. |
 
 **Examples**
 
@@ -419,20 +419,20 @@ This function returns config data for the [Module_Widgets](https://github.com/mi
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$registered** | (array)  | Description. |
-| **$unregistered** | (array)  | Description. |
+| Variable          | Type     | Description                                        |
+| ----------------- | -------- | -------------------------------------------------- |
+| **$wired**        | (bool)   | Wires actions & filters at runtime.                |
+| **$prefix**       | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**      | (array)  | Actions to be hoooked.                             |
+| **$filters**      | (array)  | Filters to be hooked.                              |
+| **$registered**   | (array)  | Widgets to register.                               |
+| **$unregistered** | (array)  | Widgets to unregister (in development).            |
 
 **Return**
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Widgets object. |
 
 **Examples**
 
