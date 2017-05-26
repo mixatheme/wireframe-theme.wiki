@@ -164,7 +164,7 @@ Code
 
 **Source**
 
-* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor.php)
+* [config-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
