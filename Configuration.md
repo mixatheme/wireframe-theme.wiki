@@ -28,7 +28,9 @@ Wireframe Theme is pre-configured with default data for the most common use case
 ### wireframe_theme_config_admin()
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
 
-| Argument | Type | Description |
+#### Arguments
+
+| Variable | Type | Description |
 | ------------- | ------------- | ------------- |
 | **$wired** | (bool) | Description. |
 | **$prefix** | (string) | Description. |
@@ -42,6 +44,7 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 | **$menu_pages** | (array) | Description. |
 | **$submenu_pages** | (array) | Description. |
 
+#### Return
 
 | Return | Type | Description |
 | ------------- | ------------- | ------------- |
