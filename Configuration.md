@@ -36,7 +36,7 @@ $wireframe_theme_container->features = function () {
 ```
 
 ## Function Reference
-You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax.
+You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax you should use.
 
 **Config Functions**
 
