@@ -94,6 +94,13 @@ This function returns config data for the [Module_Customizer](https://github.com
 | **$filters** | (array)  | Description. |
 | **$styles**  | (array)  | Description. |
 | **$scripts** | (array)  | Description. |
+| **$settings** | (array)  | Description. |
+| **$partials** | (array)  | Description. |
+| **$controls** | (array)  | Description. |
+| **$panels** | (array)  | Description. |
+| **$sections** | (array)  | Description. |
+| **$enqueue** | (array)  | Description. |
+| **$inline** | (array)  | Description. |
 
 **Return**
 
