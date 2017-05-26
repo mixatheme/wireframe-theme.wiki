@@ -68,8 +68,35 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 
 **Examples**
 
+_Example $actions array:_
+
 ```php
-Code
+$actions = array(
+		'styles' => array(
+			'tag'      => 'admin_enqueue_scripts',
+			'function' => 'styles',
+			'priority' => 10,
+			'args'     => null,
+		),
+		'scripts' => array(
+			'tag'      => 'admin_enqueue_scripts',
+			'function' => 'scripts',
+			'priority' => 10,
+			'args'     => null,
+		),
+		'menu_pages' => array(
+			'tag'      => 'admin_menu',
+			'function' => 'menu_pages',
+			'priority' => 10,
+			'args'     => null,
+		),
+		'submenu_pages' => array(
+			'tag'      => 'admin_menu',
+			'function' => 'submenu_pages',
+			'priority' => 10,
+			'args'     => null,
+		),
+	);
 ```
 
 **See**
