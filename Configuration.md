@@ -38,6 +38,8 @@ _All modules share these default arguments:_
 | **$actions**      | (array)  | Actions to be hoooked.                             |
 | **$filters**      | (array)  | Filters to be hooked.                              |
 
+**Using Configs**
+
 _Example of a config function being passed into an object parameter:_
 
 ```php
