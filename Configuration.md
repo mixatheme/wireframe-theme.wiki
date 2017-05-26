@@ -125,3 +125,46 @@ Code
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
+---
+
+### wireframe_theme_config_editor()
+This function returns config data for the [Module_Editor](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/editor/module-editor.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_Editor](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/editor/module-editor.php)
+
+**Source**
+
+* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
