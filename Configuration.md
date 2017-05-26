@@ -38,23 +38,23 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 
 | Variable           | Type     | Description  |
 | ------------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Description. |
-| **$prefix**        | (string) | Description. |
-| **$actions**       | (array)  | Description. |
-| **$filters**       | (array)  | Description. |
-| **$styles**        | (array)  | Description. |
-| **$scripts**       | (array)  | Description. |
-| **$mediamodal**    | (bool)   | Description. |
-| **$enqueue**       | (object) | Description. |
-| **$theme_page**    | (array)  | Description. |
-| **$menu_pages**    | (array)  | Description. |
-| **$submenu_pages** | (array)  | Description. |
+| **$wired**         | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc.. |
+| **$actions**       | (array)  | Actions to be hoooked. |
+| **$filters**       | (array)  | Filters to be hooked. |
+| **$styles**        | (array)  | Styles to be hooked. |
+| **$scripts**       | (array)  | Scripts to be hooked. |
+| **$mediamodal**    | (bool)   | True will load the Media Modal script. |
+| **$enqueue**       | (object) | Instantiate Core_Enqueue with $prefix, $styles, $scripts, $mediamodal. |
+| **$theme_page**    | (array)  | Theme pages to register. |
+| **$menu_pages**    | (array)  | Menu pages to register. |
+| **$submenu_pages** | (array)  | Sub menu pages to register. |
 
 **Return**
 
 | Return     | Type    | Description  |
 | ---------- | ------- | ------------ |
-| **return** | (array) | Description. |
+| **return** | (array) | Holds arguments to be passed into the Module_Admin object. |
 
 **Examples**
 
