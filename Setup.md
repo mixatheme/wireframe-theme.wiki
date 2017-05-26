@@ -1,5 +1,5 @@
 ### Bootstrapping
-Wireframe uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file essentially as a `bootstrapper` where most of the setup happens. The [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file is split up into easy-to-read and well-documented sections:
+Wireframe Theme uses the [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file as a `bootstrapper` where most of the setup happens. The [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php) file is split up into easy-to-read and well-documented sections:
 
 * § 01. [Namespaces](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-01-namespaces)
 * § 02. [Access](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#-02-access)
