@@ -304,8 +304,10 @@ This function returns config data for the [Module_Editor](https://github.com/mix
 
 **Examples**
 
+_Example string for $editor_style:_
+
 ```php
-Code
+$editor_style = WIREFRAME_THEME_CSS . 'editor-style-min';
 ```
 
 **See**
