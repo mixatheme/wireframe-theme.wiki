@@ -468,7 +468,7 @@ This function returns config data for the [Core_Language](https://github.com/mix
 **Examples**
 
 ```php
-Code
+$path = WIREFRAME_THEME_LANG;
 ```
 
 **See**
