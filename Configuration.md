@@ -679,7 +679,35 @@ This function returns config data for the [Module_Widgets](https://github.com/mi
 **Examples**
 
 ```php
-Code
+$registered = array(
+	'primary' => array(
+		'name'          => __( 'Primary', 'wireframe-theme' ),
+		'id'            => 'sidebar-1',
+		'description'   => __( 'Add important widgets here.', 'wireframe-theme' ),
+		'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
+		'after_widget'  => '</section>',
+		'before_title'  => '<h2 class="widget-title">',
+		'after_title'   => '</h2>',
+	),
+	'secondary' => array(
+		'name'          => __( 'Secondary', 'wireframe-theme' ),
+		'id'            => 'sidebar-2',
+		'description'   => __( 'Add secondary widgets here.', 'wireframe-theme' ),
+		'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
+		'after_widget'  => '</section>',
+		'before_title'  => '<h2 class="widget-title">',
+		'after_title'   => '</h2>',
+	),
+	'tertiary' => array(
+		'name'          => __( 'Tertiary', 'wireframe-theme' ),
+		'id'            => 'sidebar-3',
+		'description'   => __( 'Add tertiary widgets here.', 'wireframe-theme' ),
+		'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
+		'after_widget'  => '</section>',
+		'before_title'  => '<h2 class="widget-title">',
+		'after_title'   => '</h2>',
+	),
+);
 ```
 
 **See**
