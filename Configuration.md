@@ -33,7 +33,7 @@ _All modules share these default arguments:_
 
 | Variable          | Type     | Description                                        |
 | ----------------- | -------- | -------------------------------------------------- |
-| **$wired**        | (bool)   | Wires actions & filters via __construct() magic method.              |
+| **$wired**        | (bool)   | Wires actions & filters via __construct() magic method, e.g. when object instantiates.              |
 | **$prefix**       | (string) | Prefix for various strings, handles, scripts, etc. |
 | **$actions**      | (array)  | Actions to be hoooked.                             |
 | **$filters**      | (array)  | Filters to be hooked.                              |
