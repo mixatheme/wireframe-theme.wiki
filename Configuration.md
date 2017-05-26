@@ -168,3 +168,261 @@ Code
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
+---
+
+### wireframe_theme_config_features()
+This function returns config data for the [Module_Features](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/features/module-features.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_Features](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/features/module-features.php)
+
+**Source**
+
+* [config-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-features.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
+---
+
+### wireframe_theme_config_language()
+This function returns config data for the [Core_Language](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/core/core-language.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Core_Language](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/core/core-language.php)
+
+**Source**
+
+* [config-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-language.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
+---
+
+### wireframe_theme_config_navigation()
+This function returns config data for the [Module_Navigation](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/navigation/module-navigation.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_Navigation](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/navigation/module-navigation.php)
+
+**Source**
+
+* [config-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-navigation.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
+---
+
+### wireframe_theme_config_notices()
+This function returns config data for the [Module_Notices](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/notices/module-notices.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_Notices](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/notices/module-notices.php)
+
+**Source**
+
+* [config-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-notices.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
+---
+
+### wireframe_theme_config_ui()
+This function returns config data for the [Module_UI](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/ui/module-ui.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_UI](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/ui/module-ui.php)
+
+**Source**
+
+* [config-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-ui.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
+---
+
+### wireframe_theme_config_widgets()
+This function returns config data for the [Module_Widgets](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/widgets/module-widgets.php) object.
+
+**Parameters**
+
+| Parameter     | Type          | Description                             |
+| ------------- | ------------- | --------------------------------------- |
+| None          | None          | This function does not have parameters. |
+
+**Arguments**
+
+| Variable     | Type     | Description  |
+| ------------ | -------- | ------------ |
+| **$wired**   | (bool)   | Description. |
+| **$prefix**  | (string) | Description. |
+| **$actions** | (array)  | Description. |
+| **$filters** | (array)  | Description. |
+
+**Return**
+
+| Return     | Type    | Description  |
+| ---------- | ------- | ------------ |
+| **return** | (array) | Description. |
+
+**Examples**
+
+```php
+Code
+```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_Widgets](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/widgets/module-widgets.php)
+
+**Source**
+
+* [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets.php)
+
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
+
