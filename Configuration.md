@@ -43,34 +43,34 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 
 ```php
 function wireframe_theme_config_admin() {
-	$wired         = true
-	$prefix        = 'wireframe_theme';
-	$actions       = array();
-	$filters       = array();
-	$styles        = array();
-	$scripts       = array();
-	$mediamodal    = false
-	$enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
-	$theme_page    = array();
-	$menu_pages    = array();
-	$submenu_pages = array();
-	return array(
-		'wired'         => $wired,
-		'prefix'        => $prefix,
-		'actions'       => $actions,
-		'filters'       => $filters,
-		'enqueue'       => $enqueue,
-		'theme_page'    => $theme_page,
-		'menu_pages'    => $menu_pages,
-		'submenu_pages' => $submenu_pages,
-	);
+    $wired         = true
+    $prefix        = 'wireframe_theme';
+    $actions       = array();
+    $filters       = array();
+    $styles        = array();
+    $scripts       = array();
+    $mediamodal    = false
+    $enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
+    $theme_page    = array();
+    $menu_pages    = array();
+    $submenu_pages = array();
+    return array(
+        'wired'         => $wired,
+        'prefix'        => $prefix,
+        'actions'       => $actions,
+        'filters'       => $filters,
+        'enqueue'       => $enqueue,
+        'theme_page'    => $theme_page,
+        'menu_pages'    => $menu_pages,
+        'submenu_pages' => $submenu_pages,
+    );
 }
 ```
 See: config-admin.php
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-constants.php
+### wireframe_theme_config_customizer()
 Description
 
 ```php
@@ -78,7 +78,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-customizer.php
+### wireframe_theme_config_editor()
 Description
 
 ```php
@@ -86,7 +86,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-editor.php
+### wireframe_theme_config_features()
 Description
 
 ```php
@@ -94,7 +94,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-features.php
+### wireframe_theme_config_language()
 Description
 
 ```php
@@ -102,7 +102,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-language.php
+### wireframe_theme_config_navigation()
 Description
 
 ```php
@@ -110,7 +110,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-navigation.php
+### wireframe_theme_config_notices()
 Description
 
 ```php
@@ -118,7 +118,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-notices.php
+### wireframe_theme_config_ui()
 Description
 
 ```php
@@ -126,15 +126,7 @@ Code
 ```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
-### config-ui.php
-Description
-
-```php
-Code
-```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
-
-### config-widgets.php
+### wireframe_theme_config_widgets()
 Description
 
 ```php
