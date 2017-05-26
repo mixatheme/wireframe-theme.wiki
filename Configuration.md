@@ -68,35 +68,51 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 
 **Examples**
 
-_Example $actions array:_
+_Example array for $menu_pages:_
 
 ```php
-$actions = array(
-		'styles' => array(
-			'tag'      => 'admin_enqueue_scripts',
-			'function' => 'styles',
-			'priority' => 10,
-			'args'     => null,
-		),
-		'scripts' => array(
-			'tag'      => 'admin_enqueue_scripts',
-			'function' => 'scripts',
-			'priority' => 10,
-			'args'     => null,
-		),
-		'menu_pages' => array(
-			'tag'      => 'admin_menu',
-			'function' => 'menu_pages',
-			'priority' => 10,
-			'args'     => null,
-		),
-		'submenu_pages' => array(
-			'tag'      => 'admin_menu',
-			'function' => 'submenu_pages',
-			'priority' => 10,
-			'args'     => null,
-		),
-	);
+$menu_pages = array(
+	'menu_pages' => array(
+		'page_title' => WIREFRAME_THEME_PRODUCT,
+		'menu_title' => WIREFRAME_THEME_PRODUCT,
+		'capability' => 'manage_options',
+		'menu_slug'  => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+		'function'   => 'wireframe_theme_admin_page_callback_quickstart',
+		'icon_url'   => esc_url( '' ),
+		'position'   => 8888,
+	),
+);
+```
+
+_Example array for $submenu_pages:_
+
+```php
+$submenu_pages = array(
+	'quickstart' => array(
+		'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+		'page_title'  => 'Quickstart',
+		'menu_title'  => 'Quickstart',
+		'capability'  => 'manage_options',
+		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+		'function'    => 'wireframe_theme_admin_page_callback_quickstart',
+	),
+	'faq' => array(
+		'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+		'page_title'  => 'FAQ',
+		'menu_title'  => 'FAQ',
+		'capability'  => 'manage_options',
+		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN . '-faq' ),
+		'function'    => 'wireframe_theme_admin_page_callback_faq',
+	),
+	'support' => array(
+		'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+		'page_title'  => 'Support',
+		'menu_title'  => 'Support',
+		'capability'  => 'manage_options',
+		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN . '-support' ),
+		'function'    => 'wireframe_theme_admin_page_callback_support',
+	),
+);
 ```
 
 **See**
