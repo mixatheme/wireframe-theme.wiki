@@ -41,6 +41,10 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 | **$theme_page** | (array) | Description. |
 | **$menu_pages** | (array) | Description. |
 | **$submenu_pages** | (array) | Description. |
+
+
+| Return | Type | Description |
+| ------------- | ------------- | ------------- |
 | **return** | (array) | Description. |
 
 ```php
