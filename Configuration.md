@@ -17,16 +17,6 @@ Each config file is comprised of a single function which returns an array of arg
 ## Function Reference
 Config functions pass data as a callable parameter into an object of your choice. You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax.
 
-* [wireframe_theme_config_admin()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_admin)
-* [wireframe_theme_config_customizer()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_customizer)
-* [wireframe_theme_config_editor()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_editor)
-* [wireframe_theme_config_features()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_features)
-* [wireframe_theme_config_language()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_language)
-* [wireframe_theme_config_navigation()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_navigation)
-* [wireframe_theme_config_notices()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_notices)
-* [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
-* [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
-
 **Default Arguments**
 
 _All modules share these default arguments:_
@@ -47,6 +37,18 @@ $wireframe_theme_container->features = function () {
 	return new Module_Features( wireframe_theme_config_features() );
 };
 ```
+
+**Config Functions**
+
+* [wireframe_theme_config_admin()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_admin)
+* [wireframe_theme_config_customizer()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_customizer)
+* [wireframe_theme_config_editor()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_editor)
+* [wireframe_theme_config_features()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_features)
+* [wireframe_theme_config_language()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_language)
+* [wireframe_theme_config_navigation()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_navigation)
+* [wireframe_theme_config_notices()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_notices)
+* [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
+* [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
 
 ### wireframe_theme_config_admin()
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
