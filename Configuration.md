@@ -49,37 +49,11 @@ function wireframe_theme_config_admin() {
 	$filters       = array();
 	$styles        = array();
 	$scripts       = array();
-	return array(
-		'wired'         => $wired,
-		'prefix'        => $prefix,
-		'actions'       => $actions,
-		'filters'       => $filters,
-	);
-}
-```
-See: config-customizer
-
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
-
-### wireframe_theme_config_customizer()
-This function returns config data for the [Module_Customizer](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-customizer) object.
-
-**$wired** (bool) Description.<br>
-**$prefix** (string) Description.<br>
-**$actions** (array) Description.<br>
-**$filters** (array) Description.<br>
-**$styles** (array) Description.<br>
-**$scripts** (array) Description.<br>
-**return** (array) Description.<br>
-
-```php
-function wireframe_theme_config_customizer() {
-	$wired         = true
-	$prefix        = 'wireframe_theme';
-	$actions       = array();
-	$filters       = array();
-	$styles        = array();
-	$scripts       = array();
+	$mediamodal    = false
+	$enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
+	$theme_page    = array();
+	$menu_pages    = array();
+	$submenu_pages = array();
 	return array(
 		'wired'         => $wired,
 		'prefix'        => $prefix,
@@ -94,6 +68,22 @@ function wireframe_theme_config_customizer() {
 ```
 See: config-admin.php
 
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+
+### config-constants.php
+Description
+
+```php
+Code
+```
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+
+### config-customizer.php
+Description
+
+```php
+Code
+```
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
 
 ### config-editor.php
