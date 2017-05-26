@@ -579,7 +579,18 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 **Examples**
 
 ```php
-Code
+$notices = array(
+	'error_init' => array(
+		'selectors' => 'notice notice-warning is-dismissible',
+		'subject'   => '<strong>Wireframe Theme:</strong>',
+		'message'   => WIREFRAME_THEME_PRODUCT . ' failed to initialize. Please verify your setup.',
+	),
+	'warn_activated' => array(
+		'selectors' => 'notice notice-warning is-dismissible',
+		'subject'   => '<strong>Wireframe Theme:</strong>',
+		'message'   => 'This parent theme is intended for <em>Theme Developers</em> and <strong>does not have any styling</strong>. Did you know Wireframe also has a <a href="https://github.com/mixatheme/wireframe-child">child theme</a> with default styling? We recommend only Developers modify the parent theme. In most cases, creating unique and inspiring <a href="https://github.com/mixatheme/wireframe-child">child themes</a> is best practice.',
+	),
+);
 ```
 
 **See**
