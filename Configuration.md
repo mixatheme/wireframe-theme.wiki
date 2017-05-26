@@ -14,8 +14,29 @@ Each config file is comprised of a single function which returns an array of arg
 * [config-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-ui.php)
 * [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets.php)
 
+## Shared Arguments
+The shared arguments below will be used in every config function because every object needs these properties to be declared.
+
+| Variable          | Type     | Description                                        |
+| ----------------- | -------- | -------------------------------------------------- |
+| **$wired**        | (bool)   | Wires actions & filters via __construct() magic method, e.g. when object instantiates.              |
+| **$prefix**       | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**      | (array)  | Actions to be hoooked.                             |
+| **$filters**      | (array)  | Filters to be hooked.                              |
+
+## Using Configs
+Config functions return data that can be passed into objects. Every object needs some form of data in order to work. Generally, every time you instantiate your objects, you should pass-in a config function as an object parameter. To see what happens when you pass data to your objects, you should view the __construct() magic method of an object.
+
+_Example of a config function being passed into an object parameter:_
+
+```php
+$wireframe_theme_container->features = function () {
+	return new Module_Features( wireframe_theme_config_features() );
+};
+```
+
 ## Function Reference
-Config functions pass data as a callable parameter into an object of your choice. You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax.
+You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax.
 
 **Config Functions**
 
@@ -28,27 +49,6 @@ Config functions pass data as a callable parameter into an object of your choice
 * [wireframe_theme_config_notices()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_notices)
 * [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
 * [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
-
-**Shared Arguments**
-
-_All config functions share these arguments:_
-
-| Variable          | Type     | Description                                        |
-| ----------------- | -------- | -------------------------------------------------- |
-| **$wired**        | (bool)   | Wires actions & filters via __construct() magic method, e.g. when object instantiates.              |
-| **$prefix**       | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**      | (array)  | Actions to be hoooked.                             |
-| **$filters**      | (array)  | Filters to be hooked.                              |
-
-**Using Configs**
-
-_Example of a config function being passed into an object parameter:_
-
-```php
-$wireframe_theme_container->features = function () {
-	return new Module_Features( wireframe_theme_config_features() );
-};
-```
 
 ### wireframe_theme_config_admin()
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
