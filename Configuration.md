@@ -96,22 +96,6 @@ $submenu_pages = array(
 		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
 		'function'    => 'wireframe_theme_admin_page_callback_quickstart',
 	),
-	'faq' => array(
-		'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
-		'page_title'  => 'FAQ',
-		'menu_title'  => 'FAQ',
-		'capability'  => 'manage_options',
-		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN . '-faq' ),
-		'function'    => 'wireframe_theme_admin_page_callback_faq',
-	),
-	'support' => array(
-		'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
-		'page_title'  => 'Support',
-		'menu_title'  => 'Support',
-		'capability'  => 'manage_options',
-		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN . '-support' ),
-		'function'    => 'wireframe_theme_admin_page_callback_support',
-	),
 );
 ```
 
@@ -163,8 +147,120 @@ This function returns config data for the [Module_Customizer](https://github.com
 
 **Examples**
 
+_Example array for $settings:_
+
 ```php
-Code
+$settings = array(
+	'example_setting',
+	array(
+		'default'           => '#2ba6cb',
+		'type'              => 'theme_mod',
+		'capability'        => 'edit_theme_options',
+		'transport'         => 'postMessage',
+		'sanitize_callback' => 'sanitize_hex_color',
+	),
+);
+```
+
+_Example array for $partials:_
+
+```php
+$partials = array(
+	'blogname',
+	array(
+		'selector'        => '.site-title a',
+		'render_callback' => function() {
+			bloginfo( 'name' );
+		},
+		'container_inclusive' => false,
+	),
+);
+```
+
+_Example array for $controls:_
+
+```php
+$controls = array(
+	'example_control',
+	array(
+		'section'  => 'example_section',
+		'settings' => 'example_setting',
+		'priority' => 1,
+		'type'     => 'radio',
+		'choices'  => array(
+			'eenie'  => __( 'Eenie', 'wireframe-theme' ),
+			'meenie' => __( 'Meenie', 'wireframe-theme' ),
+			'mynee'  => __( 'Mynee', 'wireframe-theme' ),
+			'mo'     => __( 'Mo', 'wireframe-theme' ),
+		),
+		'label'       => __( 'Example Control', 'wireframe-theme' ),
+		'description' => __( 'Just an example custom control. To modify $controls, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
+		'active_callback' => '',
+		'control_class'   => null,
+	),
+	'link_color',
+	array(
+		'section'         => 'colors',
+		'settings'        => 'link_color',
+		'priority'        => 10,
+		'label'           => __( 'Link Color', 'wireframe-theme' ),
+		'description'     => __( 'Descriptions goes here...', 'wireframe-theme' ),
+		'active_callback' => '',
+		'control_class'   => 'WP_Customize_Color_Control',
+	),
+);
+```
+
+_Example array for $panels:_
+
+```php
+$panels = array(
+	'example_panel',
+	array(
+		'priority'       => 1,
+		'capability'     => 'edit_theme_options',
+		'theme_supports' => '',
+		'title'          => __( 'Example Panel', 'wireframe-theme' ),
+		'description'    => __( 'Just an example of a custom panel. To modify $panels, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
+	),
+);
+```
+
+_Example array for $secions:_
+
+```php
+$sections = array(
+	'example_section',
+	array(
+		'priority'       => 1,
+		'panel'          => 'example_panel',
+		'capability'     => 'edit_theme_options',
+		'theme_supports' => '',
+		'title'          => __( 'Example Section', 'wireframe-theme' ),
+		'description'    => __( 'Just an example of a custom section. To modify $sections, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
+	),
+);
+```
+
+_Example $enqueue object instantiation:_
+
+```php
+$enqueue = new Core_Enqueue( $prefix, $styles, $scripts );
+```
+
+_Example array for $inline:_
+
+```php
+$inline = array(
+	'body',
+	array(
+		'style'    => 'background-color',
+		'mod_name' => 'background_color',
+		'prefix'   => '#',
+		'postfix'  => '',
+		'echo'     => true,
+	),
+);
 ```
 
 **See**
