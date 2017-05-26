@@ -245,6 +245,9 @@ This function returns config data for the [Core_Language](https://github.com/mix
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$module** | (string)  | Is this module for a theme or a plugin? |
+| **$deprecated** | (bool)  | Description. |
+| **$path** | (string)  | Description. |
 
 **Return**
 
@@ -288,6 +291,9 @@ This function returns config data for the [Module_Navigation](https://github.com
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$primary_menu** | (array)  | Description. |
+| **$secondary_menu** | (array)  | Description. |
+| **$tertiary_menu** | (array)  | Description. |
 
 **Return**
 
@@ -331,6 +337,7 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$notices** | (array)  | Description. |
 
 **Return**
 
@@ -374,6 +381,7 @@ This function returns config data for the [Module_UI](https://github.com/mixathe
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$enqueue** | (array)  | Description. |
 
 **Return**
 
@@ -417,6 +425,8 @@ This function returns config data for the [Module_Widgets](https://github.com/mi
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$registered** | (array)  | Description. |
+| **$unregistered** | (array)  | Description. |
 
 **Return**
 
