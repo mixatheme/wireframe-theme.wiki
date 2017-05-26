@@ -634,7 +634,7 @@ This function returns config data for the [Module_UI](https://github.com/mixathe
 **Examples**
 
 ```php
-Code
+$enqueue = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal, $stylecss, $commentjs );
 ```
 
 **See**
