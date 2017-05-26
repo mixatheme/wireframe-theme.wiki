@@ -144,8 +144,8 @@ This function returns config data for the [Module_Editor](https://github.com/mix
 | **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
 | **$actions**       | (array)  | Actions to be hoooked. |
 | **$filters**       | (array)  | Filters to be hooked. |
-| **$editor_style** | (array)  | Description. |
-| **$style_formats** | (array)  | Description. |
+| **$editor_style** | (array)  | Path to the `TinyMCE` editor custom stylesheet. |
+| **$style_formats** | (array)  | Add `Style Formats` arrays to the `TinyMCE` editor. |
 
 **Return**
 
@@ -183,25 +183,25 @@ This function returns config data for the [Module_Features](https://github.com/m
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$custom_header** | (array)  | Description. |
-| **$content_width** | (array)  | Description. |
-| **$post_thumbnails** | (array)  | Description. |
-| **$post_thumbnails_size** | (array)  | Description. |
-| **$feed_links** | (array)  | Description. |
-| **$nav_menus** | (array)  | Description. |
-| **$post_formats** | (array)  | Description. |
-| **$custom_background** | (array)  | Description. |
-| **$html5** | (array)  | Description. |
-| **$title_tag** | (array)  | Description. |
-| **$custom_logo** | (array)  | Description. |
-| **$selective_refresh** | (array)  | Description. |
-| **$starter_content** | (array)  | Description. |
+| Variable                  | Type     | Description  |
+| ------------------------- | -------- | ------------ |
+| **$wired**                | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**               | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**              | (array)  | Actions to be hoooked. |
+| **$filters**              | (array)  | Filters to be hooked. |
+| **$custom_header**        | (array)  | Image for the theme top header section. |
+| **$content_width**        | (array)  | Maximum allowed width for any content. |
+| **$post_thumbnails**      | (array)  | Enable Post Thumbnails on certain post types. |
+| **$post_thumbnails_size** | (array)  | Size of the Post Thumbnails. |
+| **$feed_links**           | (array)  | Enables Automatic Feed Links. |
+| **$nav_menus**            | (array)  | Registers navigation menu locations for your theme. |
+| **$post_formats**         | (array)  | Enables Post Formats support. |
+| **$custom_background**    | (array)  | Enables custom backgrounds and colors. |
+| **$html5**                | (array)  | Enables HTML5 markup for search & comment forms. |
+| **$title_tag**            | (array)  | Enables management of the document title tag. |
+| **$custom_logo**          | (array)  | Enables custom logos. |
+| **$selective_refresh**    | (array)  | Enables selective refresh in the Customizer. |
+| **$starter_content**      | (array)  | To be determined. |
 
 **Return**
 
@@ -239,15 +239,15 @@ This function returns config data for the [Core_Language](https://github.com/mix
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$module** | (string)  | Is this module for a theme or a plugin? |
-| **$deprecated** | (bool)  | Description. |
-| **$path** | (string)  | Description. |
+| Variable        | Type     | Description  |
+| --------------- | -------- | -------------------------------------------------- |
+| **$wired**      | (bool)   | Wires actions & filters at runtime.                |
+| **$prefix**     | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**    | (array)  | Actions to be hoooked. |
+| **$filters**    | (array)  | Filters to be hooked. |
+| **$module**     | (string) | Is this module for a theme or a plugin? |
+| **$deprecated** | (bool)   | Use the $plugin_rel_path parameter instead? |
+| **$path**       | (string) | Path to language .mo file. |
 
 **Return**
 
@@ -287,13 +287,13 @@ This function returns config data for the [Module_Navigation](https://github.com
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$primary_menu** | (array)  | Description. |
-| **$secondary_menu** | (array)  | Description. |
-| **$tertiary_menu** | (array)  | Description. |
+| **$wired**          | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**         | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**        | (array)  | Actions to be hoooked. |
+| **$filters**        | (array)  | Filters to be hooked. |
+| **$primary_menu**   | (array)  | Registers the primary menu for your theme. |
+| **$secondary_menu** | (array)  | Registers the secondary menu for your theme. |
+| **$tertiary_menu**  | (array)  | Registers the tertiary menu for your theme. |
 
 **Return**
 
@@ -333,11 +333,11 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$notices** | (array)  | Description. |
+| **$wired**   | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**  | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions** | (array)  | Actions to be hoooked. |
+| **$filters** | (array)  | Filters to be hooked. |
+| **$notices** | (array)  | Registers notices to be hooked. |
 
 **Return**
 
