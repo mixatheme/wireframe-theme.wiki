@@ -362,9 +362,68 @@ This function returns config data for the [Module_Features](https://github.com/m
 
 **Examples**
 
+_Example array for $custom_header:_
+
 ```php
-Code
+$custom_header = array(
+	'default-image'          => '',
+	'random-default'         => true,
+	'width'                  => 2000,
+	'height'                 => 400,
+	'flex-height'            => true,
+	'flex-width'             => true,
+	'default-text-color'     => '000000',
+	'header-text'            => true,
+	'uploads'                => true,
+	'wp-head-callback'       => 'wireframe_theme_custom_header_css',
+	'admin-head-callback'    => '',
+	'admin-preview-callback' => '',
+);
 ```
+
+_Example array for $post_formats:_
+
+```php
+$post_formats = array(
+	'aside',
+	'image',
+	'video',
+	'quote',
+	'link',
+	'gallery',
+	'status',
+	'audio',
+	'chat',
+);
+```
+
+_Exammple array for $custom_background:_
+
+```php
+$custom_background = array(
+	'default-color'          => 'ffffff',
+	'default-image'          => '',
+	'wp-head-callback'       => '_custom_background_cb',
+	'admin-head-callback'    => '',
+	'admin-preview-callback' => '',
+);
+```
+
+_Example array for $custom_logo:_
+
+```php
+$custom_logo = array(
+	'height'      => 100,
+	'width'       => 400,
+	'flex-height' => true,
+	'flex-width'  => true,
+	'header-text' => array(
+		'site-title',
+		'site-description',
+	),
+);
+```
+
 
 **See**
 
