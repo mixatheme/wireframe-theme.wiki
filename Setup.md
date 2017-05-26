@@ -65,7 +65,7 @@ define( 'WIREFRAME_THEME_VERSION', '1.0.0' );
 ### § 04. Functions
 Some of your template files and objects may use helper functions. You need to grab them so they're available throughout your theme.
 
-_Example of the Wireframe Helpers section:_
+_Example of the Functions section:_
 
 ```php
 locate_template( WIREFRAME_THEME_API . 'functions/functions-helpers.php', true, true );
