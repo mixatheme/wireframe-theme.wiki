@@ -59,34 +59,17 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 **Examples**
 
 ```php
-function wireframe_theme_config_admin() {
-    $wired         = true
-    $prefix        = 'wireframe_theme';
-    $actions       = array();
-    $filters       = array();
-    $styles        = array();
-    $scripts       = array();
-    $mediamodal    = false
-    $enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
-    $theme_page    = array();
-    $menu_pages    = array();
-    $submenu_pages = array();
-    return array(
-        'wired'         => $wired,
-        'prefix'        => $prefix,
-        'actions'       => $actions,
-        'filters'       => $filters,
-        'enqueue'       => $enqueue,
-        'theme_page'    => $theme_page,
-        'menu_pages'    => $menu_pages,
-        'submenu_pages' => $submenu_pages,
-    );
-}
+Code
 ```
+
+**See**
+
+* [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
+* [Module_Customizer](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php)
 
 **Source**
 
-[config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
+* [config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -121,39 +104,17 @@ This function returns config data for the [Module_Customizer](https://github.com
 **Examples**
 
 ```php
-function wireframe_theme_config_customizer() {
-    $wired         = true
-    $prefix        = 'wireframe_theme';
-    $actions       = array();
-    $filters       = array();
-    $styles        = array();
-    $scripts       = array();
-    $mediamodal    = false
-    $enqueue       = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal );
-    $theme_page    = array();
-    $menu_pages    = array();
-    $submenu_pages = array();
-    return array(
-        'wired'         => $wired,
-        'prefix'        => $prefix,
-        'actions'       => $actions,
-        'filters'       => $filters,
-        'enqueue'       => $enqueue,
-        'theme_page'    => $theme_page,
-        'menu_pages'    => $menu_pages,
-        'submenu_pages' => $submenu_pages,
-    );
-}
+Code
 ```
 
-**Uses**
+**See**
 
 * [wireframe.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe.php)
 * [Module_Customizer](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/customizer/module-customizer.php)
 
 **Source**
 
-* [config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
+* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-customizer.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
