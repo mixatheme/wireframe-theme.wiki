@@ -28,18 +28,20 @@ Wireframe Theme is pre-configured with default data for the most common use case
 ### wireframe_theme_config_admin()
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
 
-**$wired** (bool) Description.<br>
-**$prefix** (string) Description.<br>
-**$actions** (array) Description.<br>
-**$filters** (array) Description.<br>
-**$styles** (array) Description.<br>
-**$scripts** (array) Description.<br>
-**$mediamodal** (bool) Description.<br>
-**$enqueue** (object) Description.<br>
-**$theme_page** (array) Description.<br>
-**$menu_pages** (array) Description.<br>
-**$submenu_pages** (array) Description.<br>
-**return** (array) Description.<br>
+| Argument | Type | Description |
+| ------------- | ------------- |
+| **$wired** | (bool) | Description. |
+| **$prefix** | (string) | Description. |
+| **$actions** | (array) | Description. |
+| **$filters** | (array) | Description. |
+| **$styles** | (array) | Description. |
+| **$scripts** | (array) | Description. |
+| **$mediamodal** | (bool) | Description. |
+| **$enqueue** | (object) | Description. |
+| **$theme_page** | (array) | Description. |
+| **$menu_pages** | (array) | Description. |
+| **$submenu_pages** | (array) | Description. |
+| **return** | (array) | Description. |
 
 ```php
 function wireframe_theme_config_admin() {
