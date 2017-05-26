@@ -27,6 +27,17 @@ Config functions pass data as a callable parameter into an object of your choice
 * [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
 * [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
 
+**Default Arguments**
+
+_All modules share these default arguments:_
+
+| Variable          | Type     | Description                                        |
+| ----------------- | -------- | -------------------------------------------------- |
+| **$wired**        | (bool)   | Wires actions & filters at runtime.                |
+| **$prefix**       | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**      | (array)  | Actions to be hoooked.                             |
+| **$filters**      | (array)  | Filters to be hooked.                              |
+
 _Example of a config function being passed into an object parameter:_
 
 ```php
@@ -44,14 +55,10 @@ This function returns config data for the [Module_Admin](https://github.com/mixa
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable           | Type     | Description  |
 | ------------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
 | **$styles**        | (array)  | Styles to be hooked. |
 | **$scripts**       | (array)  | Scripts to be hooked. |
 | **$mediamodal**    | (bool)   | True will load the Media Modal script. |
@@ -121,14 +128,10 @@ This function returns config data for the [Module_Customizer](https://github.com
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable      | Type     | Description  |
 | ------------- | -------- | ------------ |
-| **$wired**    | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**   | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**  | (array)  | Actions to be hoooked. |
-| **$filters**  | (array)  | Filters to be hooked. |
 | **$styles**   | (array)  | Styles to be hooked. |
 | **$scripts**  | (array)  | Scripts to be hooked. |
 | **$settings** | (array)  | Registers new Customizer settings. |
@@ -285,14 +288,10 @@ This function returns config data for the [Module_Editor](https://github.com/mix
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable     | Type     | Description  |
 | ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
 | **$editor_style** | (array)  | Path to the `TinyMCE` editor custom stylesheet. |
 | **$style_formats** | (array)  | Add `Style Formats` arrays to the `TinyMCE` editor. |
 
@@ -332,14 +331,10 @@ This function returns config data for the [Module_Features](https://github.com/m
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable                  | Type     | Description  |
 | ------------------------- | -------- | ------------ |
-| **$wired**                | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**               | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**              | (array)  | Actions to be hoooked. |
-| **$filters**              | (array)  | Filters to be hooked. |
 | **$custom_header**        | (array)  | Image for the theme top header section. |
 | **$content_width**        | (array)  | Maximum allowed width for any content. |
 | **$post_thumbnails**      | (array)  | Enable Post Thumbnails on certain post types. |
@@ -447,14 +442,10 @@ This function returns config data for the [Core_Language](https://github.com/mix
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable        | Type     | Description  |
 | --------------- | -------- | -------------------------------------------------- |
-| **$wired**      | (bool)   | Wires actions & filters at runtime.                |
-| **$prefix**     | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**    | (array)  | Actions to be hoooked. |
-| **$filters**    | (array)  | Filters to be hooked. |
 | **$module**     | (string) | Is this module for a theme or a plugin? |
 | **$deprecated** | (bool)   | Use the $plugin_rel_path parameter instead? |
 | **$path**       | (string) | Path to language .mo file. |
@@ -493,14 +484,10 @@ This function returns config data for the [Module_Navigation](https://github.com
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable            | Type     | Description                                        |
 | ------------------- | -------- | -------------------------------------------------- |
-| **$wired**          | (bool)   | Wires actions & filters at runtime.                |
-| **$prefix**         | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**        | (array)  | Actions to be hoooked.                             |
-| **$filters**        | (array)  | Filters to be hooked.                              |
 | **$primary_menu**   | (array)  | Registers the primary menu for your theme.         |
 | **$secondary_menu** | (array)  | Registers the secondary menu for your theme.       |
 | **$tertiary_menu**  | (array)  | Registers the tertiary menu for your theme.        |
@@ -560,14 +547,10 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable     | Type     | Description                                        |
 | ------------ | -------- | -------------------------------------------------- |
-| **$wired**   | (bool)   | Wires actions & filters at runtime.                |
-| **$prefix**  | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions** | (array)  | Actions to be hoooked.                             |
-| **$filters** | (array)  | Filters to be hooked.                              |
 | **$notices** | (array)  | Registers notices to be hooked.                    |
 
 **Return**
@@ -615,14 +598,10 @@ This function returns config data for the [Module_UI](https://github.com/mixathe
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable     | Type     | Description                                                            |
 | ------------ | -------- | ---------------------------------------------------------------------- |
-| **$wired**   | (bool)   | Wires actions & filters at runtime.                                    |
-| **$prefix**  | (string) | Prefix for various strings, handles, scripts, etc.                     |
-| **$actions** | (array)  | Actions to be hoooked.                                                 |
-| **$filters** | (array)  | Filters to be hooked.                                                  |
 | **$enqueue** | (object) | Instantiate Core_Enqueue with $prefix, $styles, $scripts, $mediamodal. |
 
 **Return**
@@ -659,14 +638,10 @@ This function returns config data for the [Module_Widgets](https://github.com/mi
 | ------------- | ------------- | --------------------------------------- |
 | None          | None          | This function does not have parameters. |
 
-**Arguments**
+**Custom Arguments**
 
 | Variable          | Type     | Description                                        |
 | ----------------- | -------- | -------------------------------------------------- |
-| **$wired**        | (bool)   | Wires actions & filters at runtime.                |
-| **$prefix**       | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**      | (array)  | Actions to be hoooked.                             |
-| **$filters**      | (array)  | Filters to be hooked.                              |
 | **$registered**   | (array)  | Widgets to register.                               |
 | **$unregistered** | (array)  | Widgets to unregister (in development).            |
 
