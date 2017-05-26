@@ -27,7 +27,6 @@ Config functions pass data as a callable parameter into an object of your choice
 * [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
 * [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
 
-**Example**
 _Example of a config function being passed into an object parameter:_
 
 ```php
