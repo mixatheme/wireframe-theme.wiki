@@ -3,15 +3,15 @@ Wireframe Theme is pre-configured with default data for the most common use case
 ## Config Files
 
 * [config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
-* [config-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-constants)
-* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-customizer)
-* [config-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor)
-* [config-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-features)
-* [config-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-language)
-* [config-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-navigation)
-* [config-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-notices)
-* [config-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-ui)
-* [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets)
+* [config-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-constants.php)
+* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-customizer.php)
+* [config-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor.php)
+* [config-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-features.php)
+* [config-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-language.php)
+* [config-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-navigation.php)
+* [config-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-notices.php)
+* [config-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-ui.php)
+* [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets.php)
 
 ## Function Reference
 
