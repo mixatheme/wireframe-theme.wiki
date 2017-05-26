@@ -15,6 +15,7 @@ Each config file is comprised of a single function which returns an array of arg
 * [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets.php)
 
 ## Function Reference
+Below is a list of config functions you can pass into your objects. Each function holds an array of arguments you define. You should reference each argument to see what they do. Also, you can reference some example code for each function to see the proper syntax you should use for each array.
 
 * [wireframe_theme_config_admin()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_admin)
 * [wireframe_theme_config_customizer()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_customizer)
