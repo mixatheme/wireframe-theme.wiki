@@ -68,7 +68,7 @@ function wireframe_theme_config_admin() {
 ```
 See: config-admin.php
 
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_customizer()
 Description
@@ -76,7 +76,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_editor()
 Description
@@ -84,7 +84,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_features()
 Description
@@ -92,7 +92,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_language()
 Description
@@ -100,7 +100,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_navigation()
 Description
@@ -108,7 +108,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_notices()
 Description
@@ -116,7 +116,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_ui()
 Description
@@ -124,7 +124,7 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
 ### wireframe_theme_config_widgets()
 Description
@@ -132,4 +132,4 @@ Description
 ```php
 Code
 ```
-[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#config-files)
+[Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
