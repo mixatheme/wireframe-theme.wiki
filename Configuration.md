@@ -29,7 +29,10 @@ Wireframe Theme is pre-configured with default data for the most common use case
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
 
 **Parameters**
-_None_
+
+| Parameter | Type | Description |
+| ------------- | ------------- | ------------- |
+| None | None | This function does not have parameters. |
 
 **Arguments**
 
