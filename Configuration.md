@@ -86,21 +86,21 @@ This function returns config data for the [Module_Customizer](https://github.com
 
 **Arguments**
 
-| Variable     | Type     | Description  |
-| ------------ | -------- | ------------ |
-| **$wired**         | (bool)   | Wires actions & filters at runtime. |
-| **$prefix**        | (string) | Prefix for various strings, handles, scripts, etc. |
-| **$actions**       | (array)  | Actions to be hoooked. |
-| **$filters**       | (array)  | Filters to be hooked. |
-| **$styles**        | (array)  | Styles to be hooked. |
-| **$scripts**       | (array)  | Scripts to be hooked. |
-| **$settings** | (array)  | Description. |
-| **$partials** | (array)  | Description. |
-| **$controls** | (array)  | Description. |
-| **$panels** | (array)  | Description. |
-| **$sections** | (array)  | Description. |
-| **$enqueue** | (array)  | Description. |
-| **$inline** | (array)  | Description. |
+| Variable      | Type     | Description  |
+| ------------- | -------- | ------------ |
+| **$wired**    | (bool)   | Wires actions & filters at runtime. |
+| **$prefix**   | (string) | Prefix for various strings, handles, scripts, etc. |
+| **$actions**  | (array)  | Actions to be hoooked. |
+| **$filters**  | (array)  | Filters to be hooked. |
+| **$styles**   | (array)  | Styles to be hooked. |
+| **$scripts**  | (array)  | Scripts to be hooked. |
+| **$settings** | (array)  | Registers new Customizer settings. |
+| **$partials** | (array)  | Registers new Customizer partials. |
+| **$controls** | (array)  | Registers new Customizer controls (not custom controls). |
+| **$panels**   | (array)  | Registers new Customizer panels. |
+| **$sections** | (array)  | Registers new Customizer sections. |
+| **$enqueue**  | (object) | Instantiate Core_Enqueue with $prefix, $styles, $scripts, $mediamodal. |
+| **$inline**   | (array)  | Inline styles to <head>. |
 
 **Return**
 
