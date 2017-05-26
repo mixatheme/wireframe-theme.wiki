@@ -144,6 +144,8 @@ This function returns config data for the [Module_Editor](https://github.com/mix
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$editor_style** | (array)  | Description. |
+| **$style_formats** | (array)  | Description. |
 
 **Return**
 
@@ -187,6 +189,19 @@ This function returns config data for the [Module_Features](https://github.com/m
 | **$prefix**  | (string) | Description. |
 | **$actions** | (array)  | Description. |
 | **$filters** | (array)  | Description. |
+| **$custom_header** | (array)  | Description. |
+| **$content_width** | (array)  | Description. |
+| **$post_thumbnails** | (array)  | Description. |
+| **$post_thumbnails_size** | (array)  | Description. |
+| **$feed_links** | (array)  | Description. |
+| **$nav_menus** | (array)  | Description. |
+| **$post_formats** | (array)  | Description. |
+| **$custom_background** | (array)  | Description. |
+| **$html5** | (array)  | Description. |
+| **$title_tag** | (array)  | Description. |
+| **$custom_logo** | (array)  | Description. |
+| **$selective_refresh** | (array)  | Description. |
+| **$starter_content** | (array)  | Description. |
 
 **Return**
 
