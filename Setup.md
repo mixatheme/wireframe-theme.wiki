@@ -158,7 +158,7 @@ locate_template( WIREFRAME_THEME_API . 'config/config-admin.php', true, true );
 ### § 08. Services
 Wireframe Theme "_services_" are closures you register to be added to the (object) Core_Container `$_storage` array. The `Core_Container` holds all your services so you can have access to them later. Your `Core_Theme` object uses these `services` to instantiate your dependency objects, with config data passed in (as a parameter).
 
-_Example of a Wireframe service with config data passed in:_
+_Example of a service with config data passed in:_
 
 ```php
 $wireframe_theme_container->language = function () {
@@ -187,7 +187,7 @@ _What does this code do?_
 ### § 09. Wireframe
 You can now "wire" all your dependencies together (hence, the name, _Wireframe_) by instantiating your dependencies into the `Core_Theme()` object. Voila! Happy Dance?
 
-_Example of multiple Wireframe services passed into the `Core_Theme` object:_
+_Example of multiple services passed into the `Core_Theme` object:_
 
 ```php
 $wireframe_theme = new Core_Theme(
