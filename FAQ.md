@@ -46,8 +46,8 @@ Yes. If you're using Wireframe Theme as a starter theme, you may wish to trim/re
 #### Does Wireframe Theme support CSS pre-processing?
 Yes. We use the `SCSS` syntax of [SASS](http://sass-lang.com/) or `.scss` files. **We don't support LESS**. But feel free to re-compile using the syntax and compiler/[wrapper](http://sass-lang.com/libsass) of _your_ choice. [Learn More](https://css-tricks.com/sass-vs-less/)
 
-#### Does Wireframe Theme autoload classes?
-Yes. We autoload with [Composer](https://getcomposer.org/) and support PSR-4. You should take a look at the `../themes/wireframe-theme/composer.json` file for more details. If you don't wish to support autoloading, simply remove it and include/instantiate your classes _your way_. [Learn More](https://github.com/mixatheme/Wireframe/wiki/Wireframe-Classes)
+#### Does Wireframe Theme support autoload classes?
+Yes, but autoloading is not enabled by default. We prefer to autoload with [Composer](https://getcomposer.org/) and support PSR-4. You should take a look at the `../themes/wireframe-theme/composer.json` file for more details. If you don't wish to support autoloading, simply remove it and include/instantiate your classes _your way_. [Learn More](https://github.com/mixatheme/Wireframe/wiki/Wireframe-Classes)
 
 #### Does Wireframe Theme use Composer for dependencies?
 Not out-of-the-box. We've opted to not enforce Composer dependencies because some Developers don't use Composer. However, Wireframe is currently pre-packaged with a `composer.json` file for autoloading classes, therefore, Developers can still integrate Composer to suit their own requirements.
@@ -73,7 +73,7 @@ Yes. However, since we use PSR and other OOP patterns in our **class files**, [P
 ## Object-Oriented Programming
 
 #### Do I need to know OOP to use Wireframe Theme?
-Yes. Since you're using Wireframe Theme, you probably wish to learn OOP or already know OOP. The Wireframe Theme architecture has already been built for you. At the basic starter theme level, you can swap some assets or modify some code and you're done. At the more advanced level, you can use Wireframe Theme as a boilerplate to facilitate professional OOP child theme development.
+Not at first, but you'll learn it very quickly. Since you're using Wireframe Theme, you probably wish to learn OOP or already know OOP. The Wireframe Theme architecture has already been built for you. At the basic starter theme level, you can swap some assets or modify some code and you're done. At the more advanced level, you can use Wireframe Theme as a boilerplate to facilitate professional OOP child theme development.
 
 #### How can I learn OOP?
 Read, read, and more reading! But if you don't like reading, you should checkout the [Derek Banas YouTube channel](https://www.youtube.com/user/derekbanas). OOP is not for everyone. Some people enjoy using OOP. Some people prefer procedual programming. We hope you can at least have an educational takeaway from using OOP alongside WordPress Theme Development.
