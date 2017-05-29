@@ -89,7 +89,7 @@ Read, read, and more reading! But if you don't like reading, you should checkout
 Yes! This is exactly what Wireframe Theme was created for: derivative works. It's up to you if you wish to sell your theme or not. Please keep in mind: your derivative work and the packaged libraries you use must also be GPL-compatible/compliant. **Do not use** "[_split licensing_](https://ma.tt/2015/07/licenses-going-dutch/)."
 
 #### Can I just buy a Pro version of Wireframe Theme?
-No. We developed Wireframe Theme for 1 purpose only: challenge ourselves to build an object-oriented WordPress theme, then release it to the public under the GPL for educational purposes. We sell commercial products, but Wireframe Theme is totes free without any kind of "_Pro_" version or "_Freemium_" model. Ain't nobody got time for 🐮  💩 
+No. We developed Wireframe Theme to challenge ourselves to build an object-oriented WordPress theme, then release it to the public under the GPL for educational purposes. We sell commercial products, but Wireframe Theme is totes free without any kind of "_Pro_" version or "_Freemium_" model. Ain't nobody got time for 🐮  💩 
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/FAQ#table-of-contents)
 
