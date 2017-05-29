@@ -16,6 +16,10 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 | ------------- |
 | If you use a folder name other than `wireframe-theme`, then you must require your class files individually or recompile Composer with: `$ composer dump-autoload -o`. |
 
+| 💡 Constants |
+| ------------- |
+| If you rename folders or files, don't forget that you many need to update your paths to reflect these changes. You should try to use constants as much as possible, so you're not updating too many things manually. |
+
 | 💡 Multisite Users |
 | ------------- |
 | If you are running a `Multisite` installation, you may need to `Network Enable` the `Wireframe Theme` before it appears in your site's `Appearance/Themes` screen. |
