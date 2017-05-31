@@ -40,3 +40,8 @@ The `wireframe_client` folder holds Wireframe Themes's compiled font-end assets.
 
 ### wireframe_dev
 The `wireframe_dev` folder holds Wireframe Theme's source files. This area is only intended for Developers and is also commonly known as a "_src_" directory. Developers will make any modifications they need, then recompile or process files as per needed. All pre-processed files should process into the `wireframe_client` directory for front-end consumption. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
+
+* _wireframe_dev/scripts_ - Holds JavaScript files to be processed.
+* _wireframe_dev/scss_ - Holds SASS files to be processed.
+* _wireframe_dev/vendor_ - Holds Composer files for autoloading class files.
+* _wireframe_dev/wireframe_ - Holds all the Wireframe base classes and modules.
