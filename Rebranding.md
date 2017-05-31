@@ -26,10 +26,10 @@ If you use a folder name other than `wireframe-theme`, then you must change the 
                 * :file_folder: [vendor](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/vendor)
                 * :file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/wireframe)
 
-#### wireframe_client
+## wireframe_client
 The `wireframe_client` folder holds Wireframe's compiled font-end assets. This area is intended for End-Users, also commonly referred to as a "_dist_" directory. Although anyone can modify these files to their liking, it is strongly recommended that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
 
-#### wireframe_dev
+## wireframe_dev
 The `wireframe_dev` folder holds Wireframe's classes, functions, modules, sass, etc. This area is only intended for Developers and is also commonly known as a "_src_" directory. Developers will make any modifications they need, then recompile or pre-process files as per needed. All processed files should then be mapped to the `wireframe_client` directory for front-end output. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
 
 ## Constants
