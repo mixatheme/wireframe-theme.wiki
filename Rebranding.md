@@ -1,4 +1,4 @@
-After you've taken Wireframe Theme for a test drive, you may wish to re-brand parts of the theme to make it  unique for you. You can easily do this by spending a short period of time renaming prefixes, titles, functions, constants, etc.
+After you've taken Wireframe Theme for a test drive, you'll want to re-brand parts of the theme. You can easily do this by spending a short period of time renaming prefixes, titles, functions, constants, etc. Please remember to keep all original authors, copyright, attribution and GPL notices in place.
 
 ## Search and Replace
 We recommend you **perform a precise, case-sensitive search & replace** for text such as:
@@ -7,8 +7,6 @@ We recommend you **perform a precise, case-sensitive search & replace** for text
 * wireframe-theme
 * wireframe_theme
 * etc.
-
-Please remember to keep all original authors, copyright and GPL notices in place.
 
 ## Paths
 If you use a folder name other than `wireframe-theme`, then you must load your class files individually or recompile Composer with: `$ composer dump-autoload -o`.
