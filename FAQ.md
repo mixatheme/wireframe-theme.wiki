@@ -99,7 +99,7 @@ No. We developed Wireframe Theme to challenge ourselves to build an object-orien
 MixaTheme is a WordPress development studio founded by Tada Burke.
 
 #### Who is Tada Burke?
-Tada Burke is a Creative Director (who codes) based in Washington, DC USA.
+Tada is a Creative Director (who codes) based in Washington, DC USA. Doesn't like being called a Developer.
 
 #### How do I pronounce Tada?
 Tada Burke has a Thai first name and an Irish last name. He's Thairish! The proper way to pronounce his name is: Tah-da (rhymes with Prada or Dada-ism). Stop laughing :tada: But it's okay if you say it wrong **the first time** (loud echo).
