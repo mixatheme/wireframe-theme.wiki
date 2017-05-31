@@ -14,7 +14,7 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 
 | 💡 Autoloading |
 | ------------- |
-| If you use a folder name other than `wireframe-theme`, then you must require your class files individually or recompile Composer with: `$ composer dump-autoload -o`. |
+| If you use a folder name other than `wireframe-theme`, then you must load your class files individually or recompile Composer with: `$ composer dump-autoload -o`. |
 
 | 💡 Constants |
 | ------------- |
