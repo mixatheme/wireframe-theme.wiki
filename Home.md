@@ -18,7 +18,7 @@ Thank you for using Wireframe Theme! If you're anxious, you can jump right into 
 
 | 💡 Constants |
 | ------------- |
-| If you rename folders or files, don't forget that you many need to update your paths to reflect these changes (_CSS & JS files also_). You should try to use constants as much as possible, so you're not updating too many things manually. |
+| If you rename folders or files (during your re-branding phase), don't forget to update paths in your dependencies (_CSS & JS files, etc_). You should use constants as much as possible, so you're not re-writing too many strings manually. |
 
 | 💡 Multisite Users |
 | ------------- |
