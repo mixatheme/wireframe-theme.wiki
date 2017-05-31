@@ -32,7 +32,7 @@ If you use a folder name other than `wireframe-theme`, then you must change the 
 ### wireframe_client
 The `wireframe_client` folder holds Wireframe's compiled font-end assets. This area is intended for End-Users, also commonly referred to as a "_dist_" directory. Although anyone can modify these files to their liking, it is strongly recommended that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
 
-#### wireframe_client/css
+* wireframe_client/css
 Holds compiled/compressed CSS files.
 
 ### wireframe_dev
