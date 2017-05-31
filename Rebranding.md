@@ -35,7 +35,7 @@ The `wireframe_client` folder holds Wireframe Themes's font-end assets. This are
 * _wireframe_client/css_ - Holds compiled CSS assets.
 * _wireframe_client/img_ - Holds image assets.
 * _wireframe_client/js_ - Holds compiled JS assets
-* _wireframe_client/lang_ - Holds compiled MO assets.
+* _wireframe_client/lang_ - Holds compiled MO translation files.
 * _wireframe_client/tpl_ - Holds template parts for template files.
 
 ### wireframe_dev
@@ -43,5 +43,5 @@ The `wireframe_dev` folder holds Wireframe Theme's source files. This area is on
 
 * _wireframe_dev/scripts_ - Holds JavaScript files to be processed.
 * _wireframe_dev/scss_ - Holds SASS files to be processed.
-* _wireframe_dev/vendor_ - Holds Composer files for autoloading class files.
-* _wireframe_dev/wireframe_ - Holds all the Wireframe base classes and modules.
+* _wireframe_dev/vendor_ - Holds Composer files for autoloading classes.
+* _wireframe_dev/wireframe_ - Holds the Wireframe API.
