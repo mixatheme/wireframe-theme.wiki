@@ -30,7 +30,7 @@ If you rename any folders, then you must change the path to your dependencies. I
                 * :file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/wireframe)
 
 ### wireframe_client
-The `wireframe_client` folder holds Wireframe Themes's compiled font-end assets. This area is intended for End-Users, also commonly referred to as the "_front-end_" presentation layer. Although anyone can modify these files to their liking, it is strongly recommended that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
+The `wireframe_client` folder holds Wireframe Themes's font-end assets. This area is intended for End-Users. It is highly advised that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
 
 * _wireframe_client/css_ - Holds compiled CSS assets.
 * _wireframe_client/img_ - Holds image assets.
@@ -39,7 +39,7 @@ The `wireframe_client` folder holds Wireframe Themes's compiled font-end assets.
 * _wireframe_client/tpl_ - Holds template parts for template files.
 
 ### wireframe_dev
-The `wireframe_dev` folder holds Wireframe Theme's source files. This area is only intended for Developers and is also commonly known as a "_src_" directory. Developers will make any modifications they need, then recompile or process files as per needed. All pre-processed files should process into the `wireframe_client` directory for front-end consumption. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
+The `wireframe_dev` folder holds Wireframe Theme's source files. This area is only intended for Developers. Developers make any modifications they need, then compile or process files. All pre-processed files should process into the `wireframe_client` directory for front-end consumption. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
 
 * _wireframe_dev/scripts_ - Holds JavaScript files to be processed.
 * _wireframe_dev/scss_ - Holds SASS files to be processed.
