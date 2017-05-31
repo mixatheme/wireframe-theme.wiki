@@ -26,15 +26,13 @@ If you use a folder name other than `wireframe-theme`, then you must change the 
                 * :file_folder: [js](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/js)
                 * :file_folder: [lang](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/lang)
                 * :file_folder: [tpl](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/tpl)
+
             * :open_file_folder: [wireframe_dev](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev)
-                * :file_folder: [classes](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/classes)
-                * :file_folder: [helpers](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/helpers)
-                * :file_folder: [modules](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/modules)
+
                 * :file_folder: [scripts](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scripts)
-                * :file_folder: [scss](https://github.com/mixatheme/Wireframe/tree/master/wireframe_dev/scss)
-                * :file_folder: [template-parts](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/template-parts)
-                * :file_folder: [vendor](https://github.com/mixatheme/Wireframe/tree/master/wireframe_dev/vendor)
-                * :file_folder: [wpcs](https://github.com/mixatheme/Wireframe/tree/master/wireframe_dev/wpcs)
+                * :file_folder: [scss](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scss)
+                * :file_folder: [vendor](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/vendor)
+                * :file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/wireframe)
 
 #### wireframe_client
 The `wireframe_client` folder holds Wireframe's compiled font-end assets. This area is intended for End-Users, also commonly referred to as a "_dist_" directory. Although anyone can modify these files to their liking, it is strongly recommended that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
