@@ -8,8 +8,14 @@ We recommend you perform a precise **case-sensitive search & replace** for text 
 * _wireframe_theme_
 * etc.
 
-## Paths
-If you use a folder name other than `wireframe-theme`, then you must load your class files individually or recompile Composer with: `$ composer dump-autoload -o`.
+## Folders
+There is 1 primary theme folder called, `wireframe-theme`. Inside the primary folder there are 2 sub-folders: `wireframe_client` and `wireframe_dev`.
 
-## Constants |
-| If you rename folders or files (during your re-branding phase), don't forget to update paths in your dependencies (_CSS & JS files, etc_). You should use constants as much as possible, so you're not re-writing too many strings manually.
+## Files
+Inside your primary `wireframe-theme` folder, you'll find standard WordPress template files with familiar names, e.g. `functions.php`, `404.php`, `archive.php`, `header.php`, `footer.php`, `page.php`, `sidebar.php` etc.
+
+## Paths
+If you use a folder name other than `wireframe-theme`, then you must change the path to your class files or recompile Composer with: `$ composer dump-autoload -o`.
+
+## Constants
+If you rename folders or files (during your re-branding phase), don't forget to update paths in your dependencies (_CSS & JS files, etc_). You should use constants as much as possible, so you're not re-writing too many strings manually.
