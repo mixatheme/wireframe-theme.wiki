@@ -1,11 +1,11 @@
 After you've taken Wireframe Theme for a test drive, you'll want to re-brand parts of the theme. You can easily do this by spending a short period of time renaming prefixes, titles, functions, constants, etc. Please remember to keep all original authors, copyright, attribution and GPL notices in place.
 
 ## Search and Replace
-We recommend you **perform a precise, case-sensitive search & replace** for text such as:
-* Wireframe Theme
-* WIREFRAME_THEME
-* wireframe-theme
-* wireframe_theme
+We recommend you perform a precise **case-sensitive search & replace** for text such as:
+* _Wireframe Theme_
+* _WIREFRAME_THEME_
+* _wireframe-theme_
+* _wireframe_theme_
 * etc.
 
 ## Paths
