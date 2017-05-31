@@ -8,6 +8,9 @@ We recommend you perform a precise **case-sensitive search & replace** for text 
 * _wireframe_theme_
 * etc.
 
+## Constants
+If you rename folders or files (during your re-branding phase), don't forget to update paths in your dependencies (_CSS & JS files, etc_). You should use constants as much as possible, so you're not re-writing too many strings manually.
+
 ## Structure
 If you use a folder name other than `wireframe-theme`, then you must change the path to your class files or recompile Composer with: `$ composer dump-autoload -o`.
 
@@ -31,6 +34,3 @@ The `wireframe_client` folder holds Wireframe's compiled font-end assets. This a
 
 ## wireframe_dev
 The `wireframe_dev` folder holds Wireframe's classes, functions, modules, sass, etc. This area is only intended for Developers and is also commonly known as a "_src_" directory. Developers will make any modifications they need, then recompile or pre-process files as per needed. All processed files should then be mapped to the `wireframe_client` directory for front-end output. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
-
-## Constants
-If you rename folders or files (during your re-branding phase), don't forget to update paths in your dependencies (_CSS & JS files, etc_). You should use constants as much as possible, so you're not re-writing too many strings manually.
