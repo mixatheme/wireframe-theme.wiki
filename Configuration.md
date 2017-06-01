@@ -3,16 +3,16 @@ Wireframe Theme is pre-configured with default config data for the most common u
 ## Config Files
 Each config file is comprised of a single function which returns an array of arguments you define. Below is a list of the current config files packaged with Wireframe Theme.
 
-* [config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
-* [config-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-constants.php)
-* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-customizer.php)
-* [config-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor.php)
-* [config-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-features.php)
-* [config-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-language.php)
-* [config-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-navigation.php)
-* [config-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-notices.php)
-* [config-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-ui.php)
-* [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets.php)
+* [cfg-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-admin.php)
+* [cfg-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-constants.php)
+* [cfg-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-customizer.php)
+* [cfg-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-editor.php)
+* [cfg-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-features.php)
+* [cfg-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-language.php)
+* [cfg-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-navigation.php)
+* [cfg-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-notices.php)
+* [cfg-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-ui.php)
+* [cfg-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-widgets.php)
 
 ## Config Functions
 
@@ -43,7 +43,7 @@ _Example of a config function being passed into an object parameter:_
 
 ```php
 $wireframe_theme_container->features = function () {
-	return new Module_Features( wireframe_theme_config_features() );
+    return new Module_Features( wireframe_theme_config_features() );
 };
 ```
 
@@ -83,15 +83,15 @@ _Example array for $menu_pages:_
 
 ```php
 $menu_pages = array(
-	'menu_pages' => array(
-		'page_title' => WIREFRAME_THEME_PRODUCT,
-		'menu_title' => WIREFRAME_THEME_PRODUCT,
-		'capability' => 'manage_options',
-		'menu_slug'  => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
-		'function'   => 'wireframe_theme_admin_page_callback_quickstart',
-		'icon_url'   => esc_url( '' ),
-		'position'   => 8888,
-	),
+    'menu_pages' => array(
+        'page_title' => WIREFRAME_THEME_PRODUCT,
+        'menu_title' => WIREFRAME_THEME_PRODUCT,
+        'capability' => 'manage_options',
+        'menu_slug'  => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+        'function'   => 'wireframe_theme_admin_page_callback_quickstart',
+        'icon_url'   => esc_url( '' ),
+        'position'   => 8888,
+    ),
 );
 ```
 
@@ -99,14 +99,14 @@ _Example array for $submenu_pages:_
 
 ```php
 $submenu_pages = array(
-	'quickstart' => array(
-		'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
-		'page_title'  => 'Quickstart',
-		'menu_title'  => 'Quickstart',
-		'capability'  => 'manage_options',
-		'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
-		'function'    => 'wireframe_theme_admin_page_callback_quickstart',
-	),
+    'quickstart' => array(
+        'parent_slug' => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+        'page_title'  => 'Quickstart',
+        'menu_title'  => 'Quickstart',
+        'capability'  => 'manage_options',
+        'menu_slug'   => sanitize_title( WIREFRAME_THEME_TEXTDOMAIN ),
+        'function'    => 'wireframe_theme_admin_page_callback_quickstart',
+    ),
 );
 ```
 
@@ -117,7 +117,7 @@ $submenu_pages = array(
 
 **Source**
 
-* [config-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-admin.php)
+* [cfg-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-admin.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -158,14 +158,14 @@ _Example array for $settings:_
 
 ```php
 $settings = array(
-	'example_setting',
-	array(
-		'default'           => '#2ba6cb',
-		'type'              => 'theme_mod',
-		'capability'        => 'edit_theme_options',
-		'transport'         => 'postMessage',
-		'sanitize_callback' => 'sanitize_hex_color',
-	),
+    'example_setting',
+    array(
+        'default'           => '#2ba6cb',
+        'type'              => 'theme_mod',
+        'capability'        => 'edit_theme_options',
+        'transport'         => 'postMessage',
+        'sanitize_callback' => 'sanitize_hex_color',
+    ),
 );
 ```
 
@@ -173,14 +173,14 @@ _Example array for $partials:_
 
 ```php
 $partials = array(
-	'blogname',
-	array(
-		'selector'        => '.site-title a',
-		'render_callback' => function() {
-			bloginfo( 'name' );
-		},
-		'container_inclusive' => false,
-	),
+    'blogname',
+    array(
+        'selector'        => '.site-title a',
+        'render_callback' => function() {
+            bloginfo( 'name' );
+        },
+        'container_inclusive' => false,
+    ),
 );
 ```
 
@@ -188,33 +188,33 @@ _Example array for $controls:_
 
 ```php
 $controls = array(
-	'example_control',
-	array(
-		'section'  => 'example_section',
-		'settings' => 'example_setting',
-		'priority' => 1,
-		'type'     => 'radio',
-		'choices'  => array(
-			'eenie'  => __( 'Eenie', 'wireframe-theme' ),
-			'meenie' => __( 'Meenie', 'wireframe-theme' ),
-			'mynee'  => __( 'Mynee', 'wireframe-theme' ),
-			'mo'     => __( 'Mo', 'wireframe-theme' ),
-		),
-		'label'       => __( 'Example Control', 'wireframe-theme' ),
-		'description' => __( 'Just an example custom control. To modify $controls, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
-		'active_callback' => '',
-		'control_class'   => null,
-	),
-	'link_color',
-	array(
-		'section'         => 'colors',
-		'settings'        => 'link_color',
-		'priority'        => 10,
-		'label'           => __( 'Link Color', 'wireframe-theme' ),
-		'description'     => __( 'Descriptions goes here...', 'wireframe-theme' ),
-		'active_callback' => '',
-		'control_class'   => 'WP_Customize_Color_Control',
-	),
+    'example_control',
+    array(
+        'section'  => 'example_section',
+        'settings' => 'example_setting',
+        'priority' => 1,
+        'type'     => 'radio',
+        'choices'  => array(
+            'eenie'  => __( 'Eenie', 'wireframe-theme' ),
+            'meenie' => __( 'Meenie', 'wireframe-theme' ),
+            'mynee'  => __( 'Mynee', 'wireframe-theme' ),
+            'mo'     => __( 'Mo', 'wireframe-theme' ),
+        ),
+        'label'       => __( 'Example Control', 'wireframe-theme' ),
+        'description' => __( 'Just an example custom control. To modify $controls, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
+        'active_callback' => '',
+        'control_class'   => null,
+    ),
+    'link_color',
+    array(
+        'section'         => 'colors',
+        'settings'        => 'link_color',
+        'priority'        => 10,
+        'label'           => __( 'Link Color', 'wireframe-theme' ),
+        'description'     => __( 'Descriptions goes here...', 'wireframe-theme' ),
+        'active_callback' => '',
+        'control_class'   => 'WP_Customize_Color_Control',
+    ),
 );
 ```
 
@@ -222,14 +222,14 @@ _Example array for $panels:_
 
 ```php
 $panels = array(
-	'example_panel',
-	array(
-		'priority'       => 1,
-		'capability'     => 'edit_theme_options',
-		'theme_supports' => '',
-		'title'          => __( 'Example Panel', 'wireframe-theme' ),
-		'description'    => __( 'Just an example of a custom panel. To modify $panels, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
-	),
+    'example_panel',
+    array(
+        'priority'       => 1,
+        'capability'     => 'edit_theme_options',
+        'theme_supports' => '',
+        'title'          => __( 'Example Panel', 'wireframe-theme' ),
+        'description'    => __( 'Just an example of a custom panel. To modify $panels, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
+    ),
 );
 ```
 
@@ -237,15 +237,15 @@ _Example array for $secions:_
 
 ```php
 $sections = array(
-	'example_section',
-	array(
-		'priority'       => 1,
-		'panel'          => 'example_panel',
-		'capability'     => 'edit_theme_options',
-		'theme_supports' => '',
-		'title'          => __( 'Example Section', 'wireframe-theme' ),
-		'description'    => __( 'Just an example of a custom section. To modify $sections, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
-	),
+    'example_section',
+    array(
+        'priority'       => 1,
+        'panel'          => 'example_panel',
+        'capability'     => 'edit_theme_options',
+        'theme_supports' => '',
+        'title'          => __( 'Example Section', 'wireframe-theme' ),
+        'description'    => __( 'Just an example of a custom section. To modify $sections, see the Customizer section in your functions.php file.', 'wireframe-theme' ),
+    ),
 );
 ```
 
@@ -259,14 +259,14 @@ _Example array for $inline:_
 
 ```php
 $inline = array(
-	'body',
-	array(
-		'style'    => 'background-color',
-		'mod_name' => 'background_color',
-		'prefix'   => '#',
-		'postfix'  => '',
-		'echo'     => true,
-	),
+    'body',
+    array(
+        'style'    => 'background-color',
+        'mod_name' => 'background_color',
+        'prefix'   => '#',
+        'postfix'  => '',
+        'echo'     => true,
+    ),
 );
 ```
 
@@ -277,7 +277,7 @@ $inline = array(
 
 **Source**
 
-* [config-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-customizer.php)
+* [cfg-customizer.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-customizer.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -320,7 +320,7 @@ $editor_style = WIREFRAME_THEME_CSS . 'editor-style-min';
 
 **Source**
 
-* [config-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-editor.php)
+* [cfg-editor.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-editor.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -365,18 +365,18 @@ _Example array for $custom_header:_
 
 ```php
 $custom_header = array(
-	'default-image'          => '',
-	'random-default'         => true,
-	'width'                  => 2000,
-	'height'                 => 400,
-	'flex-height'            => true,
-	'flex-width'             => true,
-	'default-text-color'     => '000000',
-	'header-text'            => true,
-	'uploads'                => true,
-	'wp-head-callback'       => 'wireframe_theme_custom_header_css',
-	'admin-head-callback'    => '',
-	'admin-preview-callback' => '',
+    'default-image'          => '',
+    'random-default'         => true,
+    'width'                  => 2000,
+    'height'                 => 400,
+    'flex-height'            => true,
+    'flex-width'             => true,
+    'default-text-color'     => '000000',
+    'header-text'            => true,
+    'uploads'                => true,
+    'wp-head-callback'       => 'wireframe_theme_custom_header_css',
+    'admin-head-callback'    => '',
+    'admin-preview-callback' => '',
 );
 ```
 
@@ -384,15 +384,15 @@ _Example array for $post_formats:_
 
 ```php
 $post_formats = array(
-	'aside',
-	'image',
-	'video',
-	'quote',
-	'link',
-	'gallery',
-	'status',
-	'audio',
-	'chat',
+    'aside',
+    'image',
+    'video',
+    'quote',
+    'link',
+    'gallery',
+    'status',
+    'audio',
+    'chat',
 );
 ```
 
@@ -400,11 +400,11 @@ _Exammple array for $custom_background:_
 
 ```php
 $custom_background = array(
-	'default-color'          => 'ffffff',
-	'default-image'          => '',
-	'wp-head-callback'       => '_custom_background_cb',
-	'admin-head-callback'    => '',
-	'admin-preview-callback' => '',
+    'default-color'          => 'ffffff',
+    'default-image'          => '',
+    'wp-head-callback'       => '_custom_background_cb',
+    'admin-head-callback'    => '',
+    'admin-preview-callback' => '',
 );
 ```
 
@@ -412,14 +412,14 @@ _Example array for $custom_logo:_
 
 ```php
 $custom_logo = array(
-	'height'      => 100,
-	'width'       => 400,
-	'flex-height' => true,
-	'flex-width'  => true,
-	'header-text' => array(
-		'site-title',
-		'site-description',
-	),
+    'height'      => 100,
+    'width'       => 400,
+    'flex-height' => true,
+    'flex-width'  => true,
+    'header-text' => array(
+        'site-title',
+        'site-description',
+    ),
 );
 ```
 
@@ -431,7 +431,7 @@ $custom_logo = array(
 
 **Source**
 
-* [config-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-features.php)
+* [cfg-features.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-features.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -473,7 +473,7 @@ $path = WIREFRAME_THEME_LANG;
 
 **Source**
 
-* [config-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-language.php)
+* [cfg-language.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-language.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -506,26 +506,26 @@ This function returns config data for the [Module_Navigation](https://github.com
 
 ```php
 $args = array(
-	'primary_menu'   => array(
-		'menu'            => '',
-		'menu_class'      => 'menu nav-menu',
-		'menu_id'         => 'primary-menu',
-		'container'       => 'div',
-		'container_class' => 'menu-all-pages-container',
-		'container_id'    => '',
-		'fallback_cb'     => '',
-		'before'          => '',
-		'after'           => '',
-		'link_before'     => '',
-		'link_after'      => '',
-		'echo'            => true,
-		'depth'           => 0,
-		'walker'          => $walker,
-		'theme_location'  => 'primary',
-		'items_wrap'      => '<div><ul id="%1$s" class="%2$s">%3$s</ul></div>',
-	),
-	'secondary_menu' => array(),
-	'tertiary_menu'  => array(),
+    'primary_menu'   => array(
+        'menu'            => '',
+        'menu_class'      => 'menu nav-menu',
+        'menu_id'         => 'primary-menu',
+        'container'       => 'div',
+        'container_class' => 'menu-all-pages-container',
+        'container_id'    => '',
+        'fallback_cb'     => '',
+        'before'          => '',
+        'after'           => '',
+        'link_before'     => '',
+        'link_after'      => '',
+        'echo'            => true,
+        'depth'           => 0,
+        'walker'          => $walker,
+        'theme_location'  => 'primary',
+        'items_wrap'      => '<div><ul id="%1$s" class="%2$s">%3$s</ul></div>',
+    ),
+    'secondary_menu' => array(),
+    'tertiary_menu'  => array(),
 );
 ```
 
@@ -536,7 +536,7 @@ $args = array(
 
 **Source**
 
-* [config-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-navigation.php)
+* [cfg-navigation.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-navigation.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -567,16 +567,16 @@ This function returns config data for the [Module_Notices](https://github.com/mi
 
 ```php
 $notices = array(
-	'error_init' => array(
-		'selectors' => 'notice notice-warning is-dismissible',
-		'subject'   => '<strong>Wireframe Theme:</strong>',
-		'message'   => WIREFRAME_THEME_PRODUCT . ' failed to initialize. Please verify your setup.',
-	),
-	'warn_activated' => array(
-		'selectors' => 'notice notice-warning is-dismissible',
-		'subject'   => '<strong>Wireframe Theme:</strong>',
-		'message'   => 'This parent theme is intended for <em>Theme Developers</em> and <strong>does not have any styling</strong>. Did you know Wireframe also has a <a href="https://github.com/mixatheme/wireframe-child">child theme</a> with default styling? We recommend only Developers modify the parent theme. In most cases, creating unique and inspiring <a href="https://github.com/mixatheme/wireframe-child">child themes</a> is best practice.',
-	),
+    'error_init' => array(
+        'selectors' => 'notice notice-warning is-dismissible',
+        'subject'   => '<strong>Wireframe Theme:</strong>',
+        'message'   => WIREFRAME_THEME_PRODUCT . ' failed to initialize. Please verify your setup.',
+    ),
+    'warn_activated' => array(
+        'selectors' => 'notice notice-warning is-dismissible',
+        'subject'   => '<strong>Wireframe Theme:</strong>',
+        'message'   => 'This parent theme is intended for <em>Theme Developers</em> and <strong>does not have any styling</strong>. Did you know Wireframe also has a <a href="https://github.com/mixatheme/wireframe-child">child theme</a> with default styling? We recommend only Developers modify the parent theme. In most cases, creating unique and inspiring <a href="https://github.com/mixatheme/wireframe-child">child themes</a> is best practice.',
+    ),
 );
 ```
 
@@ -587,7 +587,7 @@ $notices = array(
 
 **Source**
 
-* [config-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-notices.php)
+* [cfg-notices.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-notices.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -627,7 +627,7 @@ $enqueue = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal, $stylecss,
 
 **Source**
 
-* [config-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-ui.php)
+* [cfg-ui.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-ui.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
@@ -659,33 +659,33 @@ This function returns config data for the [Module_Widgets](https://github.com/mi
 
 ```php
 $registered = array(
-	'primary' => array(
-		'name'          => __( 'Primary', 'wireframe-theme' ),
-		'id'            => 'sidebar-1',
-		'description'   => __( 'Add important widgets here.', 'wireframe-theme' ),
-		'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
-		'after_widget'  => '</section>',
-		'before_title'  => '<h2 class="widget-title">',
-		'after_title'   => '</h2>',
-	),
-	'secondary' => array(
-		'name'          => __( 'Secondary', 'wireframe-theme' ),
-		'id'            => 'sidebar-2',
-		'description'   => __( 'Add secondary widgets here.', 'wireframe-theme' ),
-		'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
-		'after_widget'  => '</section>',
-		'before_title'  => '<h2 class="widget-title">',
-		'after_title'   => '</h2>',
-	),
-	'tertiary' => array(
-		'name'          => __( 'Tertiary', 'wireframe-theme' ),
-		'id'            => 'sidebar-3',
-		'description'   => __( 'Add tertiary widgets here.', 'wireframe-theme' ),
-		'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
-		'after_widget'  => '</section>',
-		'before_title'  => '<h2 class="widget-title">',
-		'after_title'   => '</h2>',
-	),
+    'primary' => array(
+        'name'          => __( 'Primary', 'wireframe-theme' ),
+        'id'            => 'sidebar-1',
+        'description'   => __( 'Add important widgets here.', 'wireframe-theme' ),
+        'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
+        'after_widget'  => '</section>',
+        'before_title'  => '<h2 class="widget-title">',
+        'after_title'   => '</h2>',
+    ),
+    'secondary' => array(
+        'name'          => __( 'Secondary', 'wireframe-theme' ),
+        'id'            => 'sidebar-2',
+        'description'   => __( 'Add secondary widgets here.', 'wireframe-theme' ),
+        'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
+        'after_widget'  => '</section>',
+        'before_title'  => '<h2 class="widget-title">',
+        'after_title'   => '</h2>',
+    ),
+    'tertiary' => array(
+        'name'          => __( 'Tertiary', 'wireframe-theme' ),
+        'id'            => 'sidebar-3',
+        'description'   => __( 'Add tertiary widgets here.', 'wireframe-theme' ),
+        'before_widget' => '<section id="%1$s" class="widget %2$s clearfix">',
+        'after_widget'  => '</section>',
+        'before_title'  => '<h2 class="widget-title">',
+        'after_title'   => '</h2>',
+    ),
 );
 ```
 
@@ -696,7 +696,7 @@ $registered = array(
 
 **Source**
 
-* [config-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/config/config-widgets.php)
+* [cfg-widgets.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-widgets.php)
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#function-reference)
 
