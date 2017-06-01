@@ -142,15 +142,15 @@ Your services objects need data, so you should grab them. You store your data in
 _Example:_
 
 ```php
-locate_template( WIREFRAME_THEME_API . 'config/config-language.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-notices.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-ui.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-navigation.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-widgets.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-features.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-customizer.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-editor.php', true, true );
-locate_template( WIREFRAME_THEME_API . 'config/config-admin.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-language.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-notices.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-ui.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-navigation.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-widgets.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-features.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-customizer.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-editor.php', true, true );
+locate_template( trailingslashit( 'wireframe_cfg' ) . 'cfg-admin.php', true, true );
 ```
 
 [Top](https://github.com/mixatheme/wireframe-theme/wiki/Setup#bootstrapping)
