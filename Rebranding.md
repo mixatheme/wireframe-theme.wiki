@@ -19,7 +19,7 @@ If you rename any folders, then you must change the path to your dependencies. I
 
 * :open_file_folder: `wp-content` (or equivalent)
     * :open_file_folder: `themes`
-        * :open_file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme)
+        * :open_file_folder: [wireframe-theme](https://github.com/mixatheme/wireframe-theme)
             * :open_file_folder: [wireframe_cfg](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_cfg)
             * :open_file_folder: [wireframe_dev](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev)
                 * :file_folder: [scripts](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scripts)
