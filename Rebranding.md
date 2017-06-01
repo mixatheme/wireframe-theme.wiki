@@ -17,29 +17,29 @@ If you rename any folders, then you must change the path to your dependencies. I
 * :open_file_folder: `wp-content` (or equivalent)
     * :open_file_folder: `themes`
         * :open_file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme)
-            * :open_file_folder: [wireframe_client](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client)
-                * :file_folder: [css](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/css)
-                * :file_folder: [img](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/img)
-                * :file_folder: [js](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/js)
-                * :file_folder: [lang](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/lang)
-                * :file_folder: [tpl](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_client/tpl)
+            * :open_file_folder: [wireframe_usr](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr)
+                * :file_folder: [css](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/css)
+                * :file_folder: [img](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/img)
+                * :file_folder: [js](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/js)
+                * :file_folder: [lang](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/lang)
+                * :file_folder: [tpl](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/tpl)
             * :open_file_folder: [wireframe_dev](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev)
                 * :file_folder: [scripts](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scripts)
                 * :file_folder: [scss](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scss)
                 * :file_folder: [vendor](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/vendor)
                 * :file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/wireframe)
 
-### wireframe_client
-The `wireframe_client` folder holds Wireframe Themes's font-end assets. This area is intended for End-Users. It is highly advised that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
+### wireframe_usr
+The `wireframe_usr` folder holds Wireframe Themes's font-end assets. This area is intended for End-Users. It is highly advised that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
 
-* _wireframe_client/css_ - Holds compiled CSS assets.
-* _wireframe_client/img_ - Holds image assets.
-* _wireframe_client/js_ - Holds compiled JS assets
-* _wireframe_client/lang_ - Holds compiled MO translation files.
-* _wireframe_client/tpl_ - Holds template parts for template files.
+* _wireframe_usr/css_ - Holds compiled CSS assets.
+* _wireframe_usr/img_ - Holds image assets.
+* _wireframe_usr/js_ - Holds compiled JS assets
+* _wireframe_usr/lang_ - Holds compiled MO translation files.
+* _wireframe_usr/tpl_ - Holds template parts for template files.
 
 ### wireframe_dev
-The `wireframe_dev` folder holds Wireframe Theme's source files. This area is only intended for Developers. Developers make any modifications they need, then compile or process files. All pre-processed files should process into the `wireframe_client` directory for front-end consumption. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
+The `wireframe_dev` folder holds Wireframe Theme's source files. This area is only intended for Developers. Developers make any modifications they need, then compile or process files. All pre-processed files should process into the `wireframe_usr` directory for front-end consumption. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
 
 * _wireframe_dev/scripts_ - Holds JavaScript files to be processed.
 * _wireframe_dev/scss_ - Holds SASS files to be processed.
