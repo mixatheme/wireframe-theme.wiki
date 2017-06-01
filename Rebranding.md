@@ -6,7 +6,10 @@ We recommend you perform a precise **case-sensitive search & replace** for strin
 * _WIREFRAME_THEME_
 * _wireframe-theme_
 * _wireframe_theme_
-* etc.
+* _wireframe_cfg_
+* _wireframe_dev_
+* _wireframe_usr_
+* _etc._
 
 ## Constants
 If you rename folders or files during your re-branding phase, don't forget to update paths in your dependencies (_CSS, JS files, etc_). You should use constants as much as possible, so you're not repeating too many strings manually.
