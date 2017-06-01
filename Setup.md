@@ -162,7 +162,7 @@ _Example of a service with config data passed in:_
 
 ```php
 $wireframe_theme_container->language = function () {
-    return new Core_Language( wireframe_theme_config_language() );
+    return new Core_Language( wireframe_theme_cfg_language() );
 };
 ```
 
@@ -170,7 +170,7 @@ _What does this code do?_
 
 1. Registers a language service with the Core_Container.
 2. Instantiates the Core_Language object.
-3. Pass-in config data from wireframe_theme_config_language() function.
+3. Pass-in config data from wireframe_theme_cfg_language() function.
 
 | 💡 **TIP** |
 | --- |
