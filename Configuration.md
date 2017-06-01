@@ -16,15 +16,15 @@ Each config file is comprised of a single function which returns an array of arg
 
 ## Config Functions
 
-* [wireframe_theme_config_admin()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_admin)
-* [wireframe_theme_config_customizer()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_customizer)
-* [wireframe_theme_config_editor()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_editor)
-* [wireframe_theme_config_features()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_features)
-* [wireframe_theme_config_language()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_language)
-* [wireframe_theme_config_navigation()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_navigation)
-* [wireframe_theme_config_notices()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_notices)
-* [wireframe_theme_config_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_ui)
-* [wireframe_theme_config_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_config_widgets)
+* [wireframe_theme_cfg_admin()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_admin)
+* [wireframe_theme_cfg_customizer()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_customizer)
+* [wireframe_theme_cfg_editor()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_editor)
+* [wireframe_theme_cfg_features()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_features)
+* [wireframe_theme_cfg_language()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_language)
+* [wireframe_theme_cfg_navigation()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_navigation)
+* [wireframe_theme_cfg_notices()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_notices)
+* [wireframe_theme_cfg_ui()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_ui)
+* [wireframe_theme_cfg_widgets()](https://github.com/mixatheme/wireframe-theme/wiki/Configuration#wireframe_theme_cfg_widgets)
 
 ## Shared Arguments
 The shared arguments below will be used in every config function because every object needs these properties to be declared.
@@ -43,14 +43,14 @@ _Example of a config function being passed into an object parameter:_
 
 ```php
 $wireframe_theme_container->features = function () {
-    return new Module_Features( wireframe_theme_config_features() );
+    return new Module_Features( wireframe_theme_cfg_features() );
 };
 ```
 
 ## Function Reference
 You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax you should use.
 
-### wireframe_theme_config_admin()
+### wireframe_theme_cfg_admin()
 This function returns config data for the [Module_Admin](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/admin/module-admin.php) object.
 
 **Parameters**
@@ -123,7 +123,7 @@ $submenu_pages = array(
 
 ---
 
-### wireframe_theme_config_customizer()
+### wireframe_theme_cfg_customizer()
 This function returns config data for the [Module_Customizer](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/customizer/module-customizer.php) object.
 
 **Parameters**
@@ -283,7 +283,7 @@ $inline = array(
 
 ---
 
-### wireframe_theme_config_editor()
+### wireframe_theme_cfg_editor()
 This function returns config data for the [Module_Editor](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/editor/module-editor.php) object.
 
 **Parameters**
@@ -326,7 +326,7 @@ $editor_style = WIREFRAME_THEME_CSS . 'editor-style-min';
 
 ---
 
-### wireframe_theme_config_features()
+### wireframe_theme_cfg_features()
 This function returns config data for the [Module_Features](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/features/module-features.php) object.
 
 **Parameters**
@@ -437,7 +437,7 @@ $custom_logo = array(
 
 ---
 
-### wireframe_theme_config_language()
+### wireframe_theme_cfg_language()
 This function returns config data for the [Core_Language](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/core/core-language.php) object.
 
 **Parameters**
@@ -479,7 +479,7 @@ $path = WIREFRAME_THEME_LANG;
 
 ---
 
-### wireframe_theme_config_navigation()
+### wireframe_theme_cfg_navigation()
 This function returns config data for the [Module_Navigation](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/navigation/module-navigation.php) object.
 
 **Parameters**
@@ -542,7 +542,7 @@ $args = array(
 
 ---
 
-### wireframe_theme_config_notices()
+### wireframe_theme_cfg_notices()
 This function returns config data for the [Module_Notices](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/notices/module-notices.php) object.
 
 **Parameters**
@@ -593,7 +593,7 @@ $notices = array(
 
 ---
 
-### wireframe_theme_config_ui()
+### wireframe_theme_cfg_ui()
 This function returns config data for the [Module_UI](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/ui/module-ui.php) object.
 
 **Parameters**
@@ -633,7 +633,7 @@ $enqueue = new Core_Enqueue( $prefix, $styles, $scripts, $mediamodal, $stylecss,
 
 ---
 
-### wireframe_theme_config_widgets()
+### wireframe_theme_cfg_widgets()
 This function returns config data for the [Module_Widgets](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_dev/wireframe/module/widgets/module-widgets.php) object.
 
 **Parameters**
