@@ -30,14 +30,8 @@ If you rename any folders, then you must change the path to your dependencies. I
                 * :file_folder: [lang](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/lang)
                 * :file_folder: [tpl](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/tpl)
 
-### wireframe_usr
-The `wireframe_usr` folder holds Wireframe Themes's font-end assets. This area is intended for End-Users. It is highly advised that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
-
-* _wireframe_usr/css_ - Holds compiled CSS assets.
-* _wireframe_usr/img_ - Holds image assets.
-* _wireframe_usr/js_ - Holds compiled JS assets
-* _wireframe_usr/lang_ - Holds compiled MO translation files.
-* _wireframe_usr/tpl_ - Holds template parts for template files.
+### wireframe_cfg
+The `wireframe_cfg` folder holds Wireframe Themes's configuration files. This area is intended for both Developers and End-Users. These configs were moved to their own folder because most people will only need to modify these files.
 
 ### wireframe_dev
 The `wireframe_dev` folder holds Wireframe Theme's source files. This area is only intended for Developers. Developers make any modifications they need, then compile or process files. All pre-processed files should process into the `wireframe_usr` directory for front-end consumption. Developers, Teams and Theme Shops should instruct their **Users/Customers to never modify these files**.
@@ -46,3 +40,12 @@ The `wireframe_dev` folder holds Wireframe Theme's source files. This area is on
 * _wireframe_dev/scss_ - Holds SASS files to be processed.
 * _wireframe_dev/vendor_ - Holds Composer files for autoloading classes.
 * _wireframe_dev/wireframe_ - Holds the Wireframe API.
+
+### wireframe_usr
+The `wireframe_usr` folder holds Wireframe Themes's font-end assets. This area is intended for End-Users. It is highly advised that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
+
+* _wireframe_usr/css_ - Holds compiled CSS assets.
+* _wireframe_usr/img_ - Holds image assets.
+* _wireframe_usr/js_ - Holds compiled JS assets
+* _wireframe_usr/lang_ - Holds compiled MO translation files.
+* _wireframe_usr/tpl_ - Holds template parts for template files.
