@@ -17,17 +17,18 @@ If you rename any folders, then you must change the path to your dependencies. I
 * :open_file_folder: `wp-content` (or equivalent)
     * :open_file_folder: `themes`
         * :open_file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme)
+            * :open_file_folder: [wireframe_cfg](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_cfg)
+            * :open_file_folder: [wireframe_dev](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev)
+                * :file_folder: [scripts](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scripts)
+                * :file_folder: [scss](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scss)
+                * :file_folder: [vendor](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/vendor)
+                * :file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/wireframe)
             * :open_file_folder: [wireframe_usr](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr)
                 * :file_folder: [css](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/css)
                 * :file_folder: [img](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/img)
                 * :file_folder: [js](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/js)
                 * :file_folder: [lang](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/lang)
                 * :file_folder: [tpl](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_usr/tpl)
-            * :open_file_folder: [wireframe_dev](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev)
-                * :file_folder: [scripts](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scripts)
-                * :file_folder: [scss](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/scss)
-                * :file_folder: [vendor](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/vendor)
-                * :file_folder: [wireframe](https://github.com/mixatheme/wireframe-theme/tree/master/wireframe_dev/wireframe)
 
 ### wireframe_usr
 The `wireframe_usr` folder holds Wireframe Themes's font-end assets. This area is intended for End-Users. It is highly advised that Developers, Teams and Theme Shops instruct Users/Customers to **install a Child Theme and only modify Child Theme files**.
