@@ -1,7 +1,7 @@
 Wireframe Theme is pre-configured with default config data for the most common use cases. Wireframe Theme performs the heavy lifting via objects (PHP class files). Your objects power-up when you wire config data through them. The quickest way to custom configure Wireframe Theme is simply by adjusting each config file.
 
 ## Config Files
-Each config file is comprised of a single function which returns an array of arguments you define. Below is a list of the current config files packaged with Wireframe Theme. Every config has a `cfg-` prefix in its filename to make it easily identifiable.
+Each config file is comprised of a single function which returns an array of arguments you define. Below is a list of the current config files packaged with Wireframe Theme. Every config file has a `cfg-` prefix in its filename to make it easily identifiable.
 
 * [cfg-admin.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-admin.php)
 * [cfg-constants.php](https://github.com/mixatheme/wireframe-theme/blob/master/wireframe_cfg/cfg-constants.php)
