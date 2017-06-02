@@ -39,7 +39,7 @@ The shared arguments below will be used in every config function because every o
 ## Using Configs
 Config functions return data that can be passed into objects. Every object needs some form of data in order to work. Generally, every time you instantiate your objects, you should pass-in a config function as an object parameter. To see what happens when you pass data to your objects, you should view the __construct() magic method of an object.
 
-_Example of a Services closure returning an object instance with a config function being passed into the object's parameter:_
+_Example of a Services closure instantiating a Module_Features object instance with a config function being passed into the object's parameter:_
 
 ```php
 $wireframe_theme_container->features = function () {
