@@ -47,6 +47,31 @@ $wireframe_theme_container->features = function () {
 };
 ```
 
+_Example of properties passed to an object's constructor:_
+
+```php
+public function __construct( $config ) {
+
+	// Declare custom properties required for this class.
+	$this->_custom_header        = $config['custom_header'];
+	$this->_content_width        = $config['content_width'];
+	$this->_post_thumbnails      = $config['post_thumbnails'];
+	$this->_post_thumbnails_size = $config['post_thumbnails_size'];
+	$this->_feed_links           = $config['feed_links'];
+	$this->_nav_menus            = $config['nav_menus'];
+	$this->_post_formats         = $config['post_formats'];
+	$this->_custom_background    = $config['custom_background'];
+	$this->_html5                = $config['html5'];
+	$this->_title_tag            = $config['title_tag'];
+	$this->_custom_logo          = $config['custom_logo'];
+	$this->_selective_refresh    = $config['selective_refresh'];
+	$this->_starter_content      = $config['starter_content'];
+
+	// Get parent Constructor.
+	parent::__construct( $config );
+}
+```
+
 ## Function Reference
 You should reference each argument inside your config functions to see what they do. Also, you can reference some example code below for each config function to view the proper array syntax you should use.
 
