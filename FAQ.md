@@ -15,7 +15,7 @@ Questions? You've come to the right place my friend. If you don't see anything h
 #### I'm having a hard time learning Wireframe Theme.
 No problem, the community is here for you. Wireframe Theme can be an educational project for novice Developers or a rapid deployment process for experienced Developers. We hope the Wireframe Theme community will grow over time with all experience levels. Head on over to the Issues area and see if a volunteer can help with your scenario.
 
-#### Why does Wireframe Theme do Y when it should do X?
+#### Why does Wireframe Theme do X when it should do Y?
 We created Wireframe Theme to suit _our own internal workflow_, hoping that others may find our work useful and educational. All Developers have their preferred coding methods. Please feel free to reach out to us if you think Wireframe Theme can do something better!
 
 #### Where are all the neat features?
