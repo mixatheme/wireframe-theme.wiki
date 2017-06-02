@@ -47,12 +47,11 @@ $wireframe_theme_container->features = function () {
 };
 ```
 
-_Example of properties passed to an object's constructor:_
+_Example of your config data passed through an object's constructor:_
 
 ```php
 public function __construct( $config ) {
 
-	// Declare custom properties required for this class.
 	$this->_custom_header        = $config['custom_header'];
 	$this->_content_width        = $config['content_width'];
 	$this->_post_thumbnails      = $config['post_thumbnails'];
@@ -67,7 +66,6 @@ public function __construct( $config ) {
 	$this->_selective_refresh    = $config['selective_refresh'];
 	$this->_starter_content      = $config['starter_content'];
 
-	// Get parent Constructor.
 	parent::__construct( $config );
 }
 ```
